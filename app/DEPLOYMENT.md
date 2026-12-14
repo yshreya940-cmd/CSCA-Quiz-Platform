@@ -17,7 +17,7 @@ The browser runs React/TypeScript built by Vite. The same Express service hosts 
 | `supabase/migrations/` | Database schema, policies, practice RPCs and student administration |
 | `supabase/functions/` | Exact archived source of six retired one-off Edge Functions; these return HTTP 410 and are not used by the active Express application |
 | `scripts/seed-supabase.ts` | One-off source content import generation / import |
-| `public/`, `src/assets/` | Original papers, question crops, syllabi and images; obtain complete binary assets from the private full source release archive |
+| `public/`, `src/assets/` | Original papers, question crops, syllabi and images; obtain complete binary assets from the full source release archive |
 | `Dockerfile` | Production frontend and server build |
 
 The runtime uses the public Supabase publishable/anon key and the signed-in user's token. Do not configure a Supabase service-role key on the running web service or in browser variables. Backend answer-key files must remain outside the frontend bundle; the server blocks private source paths.
@@ -36,11 +36,11 @@ The runtime uses the public Supabase publishable/anon key and the signed-in user
 
 There is also a separate staff site on this Droplet. Preserve its container, nginx virtual host and certificates when updating CSCA.
 
-The existing Git remote is `https://github.com/ApplyForChina/CSCA-Exam-Practice.git`. It contains older source; the current account has read access but cannot push this handoff there. This private snapshot is intended for `yshreya940-cmd/CSCA-Quiz-Platform`. No automatic deployment from the new repository is configured by this handoff. The existing workflow uses manually prepared, versioned Docker releases.
+The existing Git remote is `https://github.com/ApplyForChina/CSCA-Exam-Practice.git`. It contains older source; the current account has read access but cannot push this handoff there. This source snapshot is available at `yshreya940-cmd/CSCA-Quiz-Platform`. No automatic deployment from the new repository is configured by this handoff. The existing workflow uses manually prepared, versioned Docker releases.
 
 ## Local setup
 
-Start with the complete private source ZIP, including binary assets, and use Node.js 22. From `app/`:
+Start with the complete source ZIP, including binary assets, and use Node.js 22. From `app/`:
 
 ```bash
 npm ci
