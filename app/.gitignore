@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+tmp/
+public/pdfjs/
+.env
+.env.*
+!.env.example
+supabase/seed-source.sql
+supabase/seed-batches.json
+supabase/.temp/
+__pycache__/
+*.pyc
+.DS_Store
+**/._*
+server 2.ts

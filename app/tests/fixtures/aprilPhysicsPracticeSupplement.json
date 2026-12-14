@@ -1,0 +1,58 @@
+{
+  "variantId": "2026-04-physics-paper-1",
+  "sourcePdf": "/papers/2026-04-physics-paper-1.pdf",
+  "sourceSha256": "2c3878b445636d1b8e8d36e20faa3bb674996e316dddc880baf25a71a78cf936",
+  "questionPage": 7,
+  "solutionPage": 15,
+  "observedOriginalOptions": [
+    "A"
+  ],
+  "originalQuestion": {
+    "id": "2026-04-physics-paper-1-q38",
+    "number": 38,
+    "stemImages": [
+      {
+        "url": "/extracted-questions/2026-04-physics-paper-1/q38-stem-1.webp",
+        "width": 2313,
+        "height": 480,
+        "page": 7,
+        "bbox": [
+          0.0,
+          609.35,
+          1239.75,
+          818.93
+        ]
+      }
+    ],
+    "sourcePages": [
+      7
+    ],
+    "sourcePosition": [
+      7,
+      612.347
+    ],
+    "optionsIncludedInStem": true,
+    "options": [
+      {
+        "letter": "A"
+      },
+      {
+        "letter": "B"
+      },
+      {
+        "letter": "C"
+      },
+      {
+        "letter": "D"
+      }
+    ]
+  },
+  "practiceQuestionId": "2026-04-physics-paper-1-q38-practice-v1",
+  "addedOptionLetters": [
+    "B",
+    "C",
+    "D"
+  ],
+  "correctPracticeAnswer": "B",
+  "correctValueNewtonsPerCoulomb": 90000
+}

@@ -1,0 +1,25 @@
+{
+  "id": "8d293369-3454-4910-88d6-18d419bee8ae",
+  "prompt": "If the set B = {x | x^2 = 4}, which of the following expressions is correct?",
+  "concept": "Set theory, element-of, subset-of relations, and solving basic quadratic equations",
+  "explanation": "First, solve the equation x^2 = 4 to find the elements of set B. The solutions are x = 2 and x = -2, so B = {-2, 2}. Option A is incorrect because a set cannot equal a single number. Option C is incorrect because an element (2) cannot use the subset symbol (\\u2286). Option D is incorrect because B contains both -2 and 2, not just 2. Option B is correct because {2} is a subset of B since 2 is an element of B.",
+  "correctAnswer": "B",
+  "options": [
+    {
+      "letter": "A",
+      "text": "B = -2"
+    },
+    {
+      "letter": "B",
+      "text": "{2} \\u2286 B"
+    },
+    {
+      "letter": "C",
+      "text": "2 \\u2286 B"
+    },
+    {
+      "letter": "D",
+      "text": "B = {2}"
+    }
+  ]
+}

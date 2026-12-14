@@ -1,0 +1,946 @@
+{
+  "2025-12-chemistry-answers-1": {
+    "sourceSha256": "aea4cf825321630e55aa01e1708e787abf6ada41a0c9f49fb2163143709f81c8",
+    "method": "Explicit correct-choice red marks extracted from PDF color metadata and reviewed; no answers calculated.",
+    "keys": {
+      "1": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "2": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "3": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "4": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "5": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "6": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "7": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "8": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "9": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "10": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "11": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "12": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "13": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "14": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "15": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "16": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "17": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "18": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "20": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "21": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "22": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "23": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "24": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "25": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "26": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "27": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=7",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "28": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=7",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "29": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "30": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "31": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "32": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "33": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "35": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "36": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "37": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "38": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "39": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "40": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "41": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "42": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "43": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "45": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "46": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "47": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=16",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "48": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-1.pdf#page=16",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      }
+    },
+    "omittedQuestionNumbers": [
+      19,
+      34,
+      44
+    ]
+  },
+  "2025-12-chemistry-answers-2": {
+    "sourceSha256": "0da69d74b5a395cefceb85bb43b1148d16b0bcbba8374ff0d701ceac209d5bc5",
+    "method": "Explicit correct-choice red marks extracted from PDF color metadata and reviewed; no answers calculated.",
+    "keys": {
+      "1": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "2": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "3": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "4": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "5": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "6": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "7": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=1",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "8": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "9": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "10": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "11": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "12": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "13": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=2",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "14": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "15": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "16": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "17": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "18": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=3",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "20": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "21": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "22": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "23": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=4",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "24": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "25": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "26": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=5",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "27": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "28": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "29": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=6",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "31": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=7",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "32": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=7",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "33": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=7",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "34": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "35": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "36": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "37": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "38": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "39": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "43": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "44": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "45": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "46": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "47": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "48": {
+        "answer": "D",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "30": {
+        "answer": "B",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=7",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      },
+      "40": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=9",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      },
+      "41": {
+        "answer": "C",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=10",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      },
+      "42": {
+        "answer": "A",
+        "source": "/papers/2025-12-chemistry-answers-2.pdf#page=10",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      }
+    },
+    "omittedQuestionNumbers": [
+      19
+    ]
+  },
+  "2025-12-physics-paper-1": {
+    "sourceSha256": "58f3a29514e2d994c3005e0c0b7cb8d847168a0e05115422534c1da6c6378035",
+    "method": "Explicit correct-choice red marks extracted from PDF color metadata and reviewed; no answers calculated.",
+    "keys": {
+      "1": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "2": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "3": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "4": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "5": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "6": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "7": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "8": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "9": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "10": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "11": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "12": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "13": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "14": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "15": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "16": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "17": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "18": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "19": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "20": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "21": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "22": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "23": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "24": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "27": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "28": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "29": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "30": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "31": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "32": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "35": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "36": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "37": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "38": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "39": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "41": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=14",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "42": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "44": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "45": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "46": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=16",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "47": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=16",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "48": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=17",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "40": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=13",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      },
+      "43": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-1.pdf#page=15",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      }
+    },
+    "omittedQuestionNumbers": [
+      25,
+      26,
+      33,
+      34
+    ]
+  },
+  "2025-12-physics-paper-2": {
+    "sourceSha256": "fc44b588f4a5c024a0796b8d844ff6c0aa14b7399134caf330e99863058dd0e0",
+    "method": "Explicit correct-choice red marks extracted from PDF color metadata and reviewed; no answers calculated.",
+    "keys": {
+      "1": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "2": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "3": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "4": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "5": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "6": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "7": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=8",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "8": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "9": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "10": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "11": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "12": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "13": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=9",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "14": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "15": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "16": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "17": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "18": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "19": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "20": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=10",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "21": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "22": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "23": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "24": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "27": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=11",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "28": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "29": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "30": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "31": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "32": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "35": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=12",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "36": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "37": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "38": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "39": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "41": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "42": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=14",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "43": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=14",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "44": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=14",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "45": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=14",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "46": {
+        "answer": "D",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "47": {
+        "answer": "B",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=15",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "48": {
+        "answer": "C",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=16",
+        "notes": "Correct choice explicitly marked red in supplied source."
+      },
+      "40": {
+        "answer": "A",
+        "source": "/papers/2025-12-physics-paper-2.pdf#page=13",
+        "notes": "Single red correct-choice mark associated with the original numbered question; PDF text coordinates reviewed."
+      }
+    },
+    "omittedQuestionNumbers": [
+      25,
+      26,
+      33,
+      34
+    ]
+  }
+}

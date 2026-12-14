@@ -1,0 +1,38 @@
+name: csca-source-practice
+region: sgp
+ingress:
+  rules:
+    - match:
+        path:
+          prefix: /
+      component:
+        name: web
+services:
+  - name: web
+    github:
+      repo: ApplyForChina/CSCA-Exam-Practice
+      branch: codex/csca-blue-source-supabase
+      deploy_on_push: false
+    source_dir: CSCA-exam-tests-main
+    dockerfile_path: CSCA-exam-tests-main/Dockerfile
+    http_port: 8080
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    health_check:
+      http_path: /api/health
+      initial_delay_seconds: 20
+    envs:
+      - key: NODE_ENV
+        value: production
+        scope: RUN_TIME
+      - key: PORT
+        value: '8080'
+        scope: RUN_TIME
+      - key: SUPABASE_URL
+        value: REPLACE_WITH_PROJECT_URL
+        scope: RUN_TIME
+      - key: SUPABASE_ANON_KEY
+        value: REPLACE_WITH_PUBLISHABLE_OR_ANON_KEY
+        scope: RUN_TIME
+      # Optional: add GEMINI_API_KEY as a RUN_TIME SECRET and GEMINI_MODEL as
+      # a RUN_TIME GENERAL value. Do not add a Supabase service-role key.

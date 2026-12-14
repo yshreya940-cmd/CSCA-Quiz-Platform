@@ -1,0 +1,10519 @@
+{
+  "2026-03-mathematics-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        120,
+        180.3855421686747,
+        867.5,
+        197.5843373493976
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        120,
+        370.7704502219404,
+        867.5,
+        387.9692454026633
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        120,
+        557.5556436271402,
+        867.5,
+        574.3544705136335
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        120,
+        721.5426442612555,
+        867.5,
+        748.3406785034877
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        120,
+        909.9277108433736,
+        867.5,
+        925.1266645529487
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "6": {
+      "page": 2,
+      "bbox": [
+        120,
+        107.99128091312619,
+        867.5,
+        132.78947368421052
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        120,
+        369.9705136334813,
+        867.5,
+        386.76934051997466
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        120,
+        539.95703868104,
+        867.5,
+        565.1551997463539
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        120,
+        800.7363665187064,
+        867.5,
+        815.9353202282816
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        120,
+        978.7222574508561,
+        867.5,
+        995.921052631579
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "11": {
+      "page": 3,
+      "bbox": [
+        120,
+        125.98985415345594,
+        867.5,
+        152.78788839568801
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "12": {
+      "page": 3,
+      "bbox": [
+        120,
+        427.1659797083069,
+        867.5,
+        441.9649651236525
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "13": {
+      "page": 3,
+      "bbox": [
+        120,
+        596.3525681674065,
+        867.5,
+        617.9510145846544
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        120,
+        761.5394736842105,
+        867.5,
+        776.7384273937857
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        120,
+        996.7208306911858,
+        867.5,
+        1013.9196258719087
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "16": {
+      "page": 4,
+      "bbox": [
+        120,
+        111.9909638554217,
+        867.5,
+        127.18991756499683
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "17": {
+      "page": 4,
+      "bbox": [
+        120,
+        277.97780596068486,
+        867.5,
+        295.17660114140773
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "18": {
+      "page": 4,
+      "bbox": [
+        120,
+        471.9624286620165,
+        867.5,
+        487.1613823715916
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "19": {
+      "page": 4,
+      "bbox": [
+        120,
+        663.9472098922004,
+        867.5,
+        679.1461636017756
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "20": {
+      "page": 4,
+      "bbox": [
+        120,
+        921.92675967026,
+        867.5,
+        937.1257133798351
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "21": {
+      "page": 5,
+      "bbox": [
+        120,
+        176.3858592263792,
+        867.5,
+        191.58481293595435
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "22": {
+      "page": 5,
+      "bbox": [
+        120,
+        404.3677869372226,
+        867.5,
+        421.1666138237159
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "23": {
+      "page": 5,
+      "bbox": [
+        120,
+        597.9524413443247,
+        867.5,
+        613.1513950538998
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "24": {
+      "page": 5,
+      "bbox": [
+        120,
+        767.5389980976538,
+        867.5,
+        782.7379518072289
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "25": {
+      "page": 5,
+      "bbox": [
+        120,
+        953.5242549143944,
+        867.5,
+        968.7232086239696
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "26": {
+      "page": 6,
+      "bbox": [
+        120,
+        113.99080532656944,
+        867.5,
+        143.58861762840837
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "27": {
+      "page": 6,
+      "bbox": [
+        120,
+        367.1707355738745,
+        867.5,
+        381.96972098922004
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "28": {
+      "page": 6,
+      "bbox": [
+        120,
+        557.5556436271402,
+        867.5,
+        574.3544705136335
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "29": {
+      "page": 6,
+      "bbox": [
+        120,
+        728.7420735573875,
+        867.5,
+        743.9410272669626
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "30": {
+      "page": 6,
+      "bbox": [
+        120,
+        897.928662016487,
+        867.5,
+        913.1276157260621
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "31": {
+      "page": 7,
+      "bbox": [
+        120,
+        134.3891883322765,
+        867.5,
+        157.18753963221306
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "32": {
+      "page": 7,
+      "bbox": [
+        120,
+        352.77187698161066,
+        867.5,
+        379.1699429296132
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "33": {
+      "page": 7,
+      "bbox": [
+        120,
+        569.5546924540266,
+        867.5,
+        584.7536461636018
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "34": {
+      "page": 7,
+      "bbox": [
+        120,
+        738.3413126188966,
+        867.5,
+        763.139505389981
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "35": {
+      "page": 7,
+      "bbox": [
+        120,
+        1001.5204502219405,
+        867.5,
+        1016.7194039315156
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "36": {
+      "page": 8,
+      "bbox": [
+        120,
+        126.38982244768548,
+        867.5,
+        151.18801521876983
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "37": {
+      "page": 8,
+      "bbox": [
+        120,
+        317.5746670894103,
+        867.5,
+        334.3734939759036
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "38": {
+      "page": 8,
+      "bbox": [
+        120,
+        546.3565313887127,
+        867.5,
+        571.1547241597971
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "39": {
+      "page": 8,
+      "bbox": [
+        120,
+        783.1377615726062,
+        867.5,
+        807.9359543436906
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "40": {
+      "page": 9,
+      "bbox": [
+        120,
+        134.3891883322765,
+        867.5,
+        149.58814204185163
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "41": {
+      "page": 9,
+      "bbox": [
+        120,
+        343.572606214331,
+        867.5,
+        368.77076727964493
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "42": {
+      "page": 9,
+      "bbox": [
+        120,
+        599.5523145212429,
+        867.5,
+        614.751268230818
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "43": {
+      "page": 9,
+      "bbox": [
+        120,
+        764.7392200380469,
+        867.5,
+        779.938173747622
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "44": {
+      "page": 10,
+      "bbox": [
+        120,
+        115.59067850348764,
+        867.5,
+        133.18944197844007
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "45": {
+      "page": 10,
+      "bbox": [
+        120,
+        287.57704502219406,
+        867.5,
+        302.77599873176916
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "46": {
+      "page": 10,
+      "bbox": [
+        120,
+        499.1602726696259,
+        867.5,
+        515.9590995561192
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "47": {
+      "page": 10,
+      "bbox": [
+        120,
+        691.1450538998098,
+        867.5,
+        707.5439124920736
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "48": {
+      "page": 11,
+      "bbox": [
+        120,
+        153.98763474952443,
+        867.5,
+        169.18658845909957
+      ],
+      "method": "visually-checked-number-margin"
+    }
+  },
+  "2026-03-mathematics-paper-2": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        120,
+        180.3855421686747,
+        867.5,
+        197.5843373493976
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        120,
+        345.1724793912492,
+        867.5,
+        362.77124286620165
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        120,
+        513.1591629676601,
+        867.5,
+        532.3577996195307
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        120,
+        679.9459416613823,
+        867.5,
+        722.7427076727964
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        120,
+        877.1303107165504,
+        867.5,
+        893.9291376030437
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "6": {
+      "page": 2,
+      "bbox": [
+        120,
+        117.19055168040583,
+        867.5,
+        142.78868103994927
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        120,
+        373.57022828154726,
+        867.5,
+        393.96876981610654
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        120,
+        573.1544071020926,
+        867.5,
+        596.7526949904883
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        120,
+        823.1345909955612,
+        867.5,
+        839.9334178820545
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        120,
+        1004.3202282815473,
+        867.5,
+        1021.1190551680406
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "11": {
+      "page": 3,
+      "bbox": [
+        120,
+        124.78994927076728,
+        867.5,
+        164.78693722257452
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "12": {
+      "page": 3,
+      "bbox": [
+        120,
+        370.7704502219404,
+        867.5,
+        386.76934051997466
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "13": {
+      "page": 3,
+      "bbox": [
+        120,
+        540.3570069752695,
+        867.5,
+        562.355421686747
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        120,
+        706.3438490805327,
+        867.5,
+        721.1428344958782
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        120,
+        951.9243817374762,
+        867.5,
+        968.7232086239696
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "16": {
+      "page": 4,
+      "bbox": [
+        120,
+        111.59099556119214,
+        867.5,
+        127.18991756499683
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "17": {
+      "page": 4,
+      "bbox": [
+        120,
+        279.1777108433735,
+        867.5,
+        296.77647431832594
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "18": {
+      "page": 4,
+      "bbox": [
+        120,
+        455.56372859860494,
+        867.5,
+        472.3625554850983
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "19": {
+      "page": 4,
+      "bbox": [
+        120,
+        631.9497463538364,
+        867.5,
+        647.9486366518706
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "20": {
+      "page": 4,
+      "bbox": [
+        120,
+        889.129359543437,
+        867.5,
+        905.9281864299303
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "21": {
+      "page": 5,
+      "bbox": [
+        120,
+        144.38839568801524,
+        867.5,
+        159.98731769181992
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "22": {
+      "page": 5,
+      "bbox": [
+        120,
+        365.5708623969563,
+        867.5,
+        381.96972098922004
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "23": {
+      "page": 5,
+      "bbox": [
+        120,
+        543.556753329106,
+        867.5,
+        559.1556753329106
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "24": {
+      "page": 5,
+      "bbox": [
+        120,
+        713.5432783766646,
+        867.5,
+        730.3421052631579
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "25": {
+      "page": 5,
+      "bbox": [
+        120,
+        881.5299619530755,
+        867.5,
+        899.928662016487
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "26": {
+      "page": 6,
+      "bbox": [
+        120,
+        114.390773620799,
+        867.5,
+        143.58861762840837
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "27": {
+      "page": 6,
+      "bbox": [
+        120,
+        370.7704502219404,
+        867.5,
+        386.76934051997466
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "28": {
+      "page": 6,
+      "bbox": [
+        120,
+        570.3546290424857,
+        867.5,
+        590.753170577045
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "29": {
+      "page": 6,
+      "bbox": [
+        120,
+        746.7406467977172,
+        867.5,
+        761.9396005072923
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "30": {
+      "page": 6,
+      "bbox": [
+        120,
+        915.9272352568167,
+        867.5,
+        932.7260621433101
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "31": {
+      "page": 7,
+      "bbox": [
+        120,
+        130.38950538998097,
+        867.5,
+        154.38776157260622
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "32": {
+      "page": 7,
+      "bbox": [
+        120,
+        343.97257450856057,
+        867.5,
+        368.77076727964493
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "33": {
+      "page": 7,
+      "bbox": [
+        120,
+        558.3555802155993,
+        867.5,
+        574.3544705136335
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "34": {
+      "page": 7,
+      "bbox": [
+        120,
+        726.3422637920102,
+        867.5,
+        751.1404565630945
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "35": {
+      "page": 7,
+      "bbox": [
+        120,
+        985.921686746988,
+        867.5,
+        1001.9205770450222
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "36": {
+      "page": 8,
+      "bbox": [
+        120,
+        132.38934686112873,
+        867.5,
+        160.38728598604948
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "37": {
+      "page": 8,
+      "bbox": [
+        120,
+        313.5749841471148,
+        867.5,
+        334.3734939759036
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "38": {
+      "page": 8,
+      "bbox": [
+        120,
+        569.1547241597971,
+        867.5,
+        592.3530437539632
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "39": {
+      "page": 8,
+      "bbox": [
+        120,
+        804.3360811667724,
+        867.5,
+        829.1342739378567
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "40": {
+      "page": 9,
+      "bbox": [
+        120,
+        132.78931515535828,
+        867.5,
+        149.58814204185163
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "41": {
+      "page": 9,
+      "bbox": [
+        120,
+        372.3703233988586,
+        867.5,
+        399.96829422954977
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "42": {
+      "page": 9,
+      "bbox": [
+        120,
+        632.349714648066,
+        867.5,
+        649.1485415345593
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "43": {
+      "page": 9,
+      "bbox": [
+        120,
+        799.9364299302473,
+        867.5,
+        815.9353202282816
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "44": {
+      "page": 10,
+      "bbox": [
+        120,
+        117.99048826886494,
+        867.5,
+        133.18944197844007
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "45": {
+      "page": 10,
+      "bbox": [
+        120,
+        287.1770767279645,
+        867.5,
+        302.77599873176916
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "46": {
+      "page": 10,
+      "bbox": [
+        120,
+        510.7593532022828,
+        867.5,
+        524.7584020291694
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "47": {
+      "page": 10,
+      "bbox": [
+        120,
+        705.5439124920736,
+        867.5,
+        724.3425808497146
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "48": {
+      "page": 11,
+      "bbox": [
+        120,
+        142.78852251109703,
+        867.5,
+        158.78741280913127
+      ],
+      "method": "visually-checked-number-margin"
+    }
+  },
+  "2026-01-chemistry-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        53.97633646742781,
+        309.19371686460806,
+        570.339,
+        327.19339382422805
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        52.77686232370719,
+        523.5893881235154,
+        570.339,
+        541.5890650831354
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "3": {
+      "page": 2,
+      "bbox": [
+        53.17668703828073,
+        77.99838479809976,
+        570.339,
+        95.99806175771971
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "4": {
+      "page": 2,
+      "bbox": [
+        53.97633646742781,
+        290.7940883610451,
+        570.339,
+        308.7937653206651
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "5": {
+      "page": 2,
+      "bbox": [
+        55.57563532572197,
+        505.1897596199525,
+        570.339,
+        523.1894365795724
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "6": {
+      "page": 3,
+      "bbox": [
+        52.77686232370719,
+        77.59839287410927,
+        570.339,
+        95.59806983372921
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "7": {
+      "page": 3,
+      "bbox": [
+        53.576511752854266,
+        291.99406413301665,
+        570.339,
+        309.9937410926366
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "8": {
+      "page": 3,
+      "bbox": [
+        54.37616118200135,
+        507.189719239905,
+        570.339,
+        525.1893961995249
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "9": {
+      "page": 4,
+      "bbox": [
+        53.576511752854266,
+        78.39837672209026,
+        570.339,
+        96.39805368171021
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "10": {
+      "page": 4,
+      "bbox": [
+        51.97721289456011,
+        291.1940802850356,
+        570.339,
+        309.19375724465556
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "11": {
+      "page": 4,
+      "bbox": [
+        53.97633646742781,
+        505.1897596199525,
+        570.339,
+        523.1894365795724
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "12": {
+      "page": 5,
+      "bbox": [
+        52.77686232370719,
+        79.59835249406176,
+        570.339,
+        97.59802945368172
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "13": {
+      "page": 5,
+      "bbox": [
+        53.17668703828073,
+        292.7940479809976,
+        570.339,
+        310.7937249406176
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "14": {
+      "page": 5,
+      "bbox": [
+        54.37616118200135,
+        505.1897596199525,
+        570.339,
+        523.1894365795724
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "15": {
+      "page": 6,
+      "bbox": [
+        51.17756346541303,
+        77.99838479809976,
+        570.339,
+        95.99806175771971
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "16": {
+      "page": 6,
+      "bbox": [
+        51.97721289456011,
+        291.99406413301665,
+        570.339,
+        309.9937410926366
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "17": {
+      "page": 6,
+      "bbox": [
+        53.97633646742781,
+        506.7897273159145,
+        570.339,
+        524.7894042755345
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "18": {
+      "page": 7,
+      "bbox": [
+        53.97633646742781,
+        77.99838479809976,
+        570.339,
+        95.99806175771971
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "19": {
+      "page": 7,
+      "bbox": [
+        53.17668703828073,
+        547.9888954869359,
+        570.339,
+        565.9885724465558
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "20": {
+      "page": 8,
+      "bbox": [
+        53.576511752854266,
+        80.39833634204275,
+        570.339,
+        98.39801330166271
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "21": {
+      "page": 8,
+      "bbox": [
+        53.17668703828073,
+        328.7933211401425,
+        570.339,
+        346.7929980997625
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "22": {
+      "page": 8,
+      "bbox": [
+        53.17668703828073,
+        543.9889762470309,
+        570.339,
+        561.9886532066508
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "23": {
+      "page": 9,
+      "bbox": [
+        53.17668703828073,
+        79.99834441805226,
+        570.339,
+        97.99802137767222
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "24": {
+      "page": 9,
+      "bbox": [
+        52.77686232370719,
+        294.7940076009501,
+        570.339,
+        312.79368456057006
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "25": {
+      "page": 9,
+      "bbox": [
+        52.77686232370719,
+        509.58967078384796,
+        570.339,
+        527.5893477434679
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "26": {
+      "page": 10,
+      "bbox": [
+        51.97721289456011,
+        78.39837672209026,
+        570.339,
+        96.39805368171021
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "27": {
+      "page": 10,
+      "bbox": [
+        52.77686232370719,
+        294.7940076009501,
+        570.339,
+        312.79368456057006
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "28": {
+      "page": 10,
+      "bbox": [
+        55.17581061114843,
+        539.5890650831354,
+        570.339,
+        557.5887420427554
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "29": {
+      "page": 11,
+      "bbox": [
+        52.77686232370719,
+        79.59835249406176,
+        570.339,
+        97.59802945368172
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "30": {
+      "page": 11,
+      "bbox": [
+        52.77686232370719,
+        295.19399952494064,
+        570.339,
+        313.19367648456057
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "31": {
+      "page": 11,
+      "bbox": [
+        53.17668703828073,
+        508.3896950118765,
+        570.339,
+        526.3893719714964
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "32": {
+      "page": 12,
+      "bbox": [
+        52.77686232370719,
+        78.79836864608076,
+        570.339,
+        96.79804560570071
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "33": {
+      "page": 12,
+      "bbox": [
+        53.17668703828073,
+        291.59407220902614,
+        570.339,
+        309.59374916864607
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "34": {
+      "page": 12,
+      "bbox": [
+        53.576511752854266,
+        506.7897273159145,
+        570.339,
+        524.7894042755345
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "35": {
+      "page": 13,
+      "bbox": [
+        51.57738817998657,
+        80.39833634204275,
+        570.339,
+        98.39801330166271
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "36": {
+      "page": 13,
+      "bbox": [
+        51.57738817998657,
+        327.593345368171,
+        570.339,
+        345.593022327791
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "37": {
+      "page": 13,
+      "bbox": [
+        52.77686232370719,
+        539.5890650831354,
+        570.339,
+        557.5887420427554
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "38": {
+      "page": 14,
+      "bbox": [
+        53.97633646742781,
+        79.99834441805226,
+        570.339,
+        97.99802137767222
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "39": {
+      "page": 14,
+      "bbox": [
+        52.37703760913365,
+        327.593345368171,
+        570.339,
+        345.593022327791
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "40": {
+      "page": 14,
+      "bbox": [
+        53.97633646742781,
+        571.9884109263658,
+        570.339,
+        589.9880878859858
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "41": {
+      "page": 15,
+      "bbox": [
+        53.17668703828073,
+        119.19755296912115,
+        570.339,
+        137.19722992874108
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "42": {
+      "page": 15,
+      "bbox": [
+        51.57738817998657,
+        334.7932,
+        570.339,
+        352.79287695961995
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "43": {
+      "page": 15,
+      "bbox": [
+        53.17668703828073,
+        579.5882574821853,
+        570.339,
+        597.5879344418053
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "44": {
+      "page": 16,
+      "bbox": [
+        53.17668703828073,
+        243.59504133016628,
+        570.339,
+        261.5947182897862
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "45": {
+      "page": 16,
+      "bbox": [
+        52.37703760913365,
+        489.19008266033256,
+        570.339,
+        507.1897596199525
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "46": {
+      "page": 16,
+      "bbox": [
+        52.77686232370719,
+        702.7857700712589,
+        570.339,
+        720.7854470308789
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "47": {
+      "page": 17,
+      "bbox": [
+        53.576511752854266,
+        458.3907045130641,
+        570.339,
+        476.3903814726841
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "48": {
+      "page": 18,
+      "bbox": [
+        54.37616118200135,
+        116.39760950118765,
+        570.339,
+        134.3972864608076
+      ],
+      "method": "visually-checked-recurring-source-label"
+    },
+    "_globalContextBoxes": [
+      {
+        "page": 1,
+        "bbox": [
+          51,
+          199,
+          401,
+          225
+        ]
+      }
+    ]
+  },
+  "2026-03-chemistry-paper-2": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        75,
+        100.59719304306674,
+        572.6,
+        115.59719304306674
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        75,
+        203.79439692380504,
+        572.6,
+        218.79439692380504
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        75,
+        307.3915899668718,
+        572.6,
+        322.3915899668718
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        75,
+        410.5887938476101,
+        572.6,
+        425.5887938476101
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        75,
+        514.1859868906768,
+        572.6,
+        529.1859868906768
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "6": {
+      "page": 2,
+      "bbox": [
+        75,
+        138.99615262659725,
+        572.6,
+        153.99615262659725
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        75,
+        246.59323729294843,
+        572.6,
+        261.5932372929484
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        75,
+        352.99035447231427,
+        572.6,
+        367.99035447231427
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        75,
+        459.78746081400857,
+        572.6,
+        474.78746081400857
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        75,
+        566.9845563180313,
+        572.6,
+        581.9845563180313
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "11": {
+      "page": 3,
+      "bbox": [
+        75,
+        143.79602257453857,
+        572.6,
+        158.79602257453857
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "12": {
+      "page": 3,
+      "bbox": [
+        75,
+        246.59323729294843,
+        572.6,
+        261.5932372929484
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "13": {
+      "page": 3,
+      "bbox": [
+        75,
+        349.39045201135826,
+        572.6,
+        364.39045201135826
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        75,
+        452.1876667297681,
+        572.6,
+        467.1876667297681
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        75,
+        555.3848706105065,
+        572.6,
+        570.3848706105065
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "16": {
+      "page": 4,
+      "bbox": [
+        75,
+        130.9963693800284,
+        572.6,
+        145.9963693800284
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "17": {
+      "page": 4,
+      "bbox": [
+        75,
+        231.79363828679604,
+        572.6,
+        246.79363828679604
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "18": {
+      "page": 4,
+      "bbox": [
+        75,
+        332.19091803123524,
+        572.6,
+        347.19091803123524
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "19": {
+      "page": 4,
+      "bbox": [
+        75,
+        447.3877967818268,
+        572.6,
+        462.3877967818268
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "20": {
+      "page": 4,
+      "bbox": [
+        75,
+        547.3850873639376,
+        572.6,
+        562.3850873639376
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "21": {
+      "page": 5,
+      "bbox": [
+        75,
+        135.39625016564128,
+        572.6,
+        150.39625016564128
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "22": {
+      "page": 5,
+      "bbox": [
+        75,
+        247.3932156176053,
+        572.6,
+        262.3932156176053
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "23": {
+      "page": 5,
+      "bbox": [
+        75,
+        359.39018106956934,
+        572.6,
+        374.39018106956934
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "24": {
+      "page": 5,
+      "bbox": [
+        75,
+        471.3871465215334,
+        572.6,
+        486.3871465215334
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "25": {
+      "page": 5,
+      "bbox": [
+        75,
+        583.3841119734974,
+        572.6,
+        598.3841119734974
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "26": {
+      "page": 6,
+      "bbox": [
+        75,
+        96.19731225745386,
+        572.6,
+        111.19731225745386
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "27": {
+      "page": 6,
+      "bbox": [
+        75,
+        202.5944294368197,
+        572.6,
+        217.5944294368197
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "29": {
+      "page": 6,
+      "bbox": [
+        75,
+        368.989920965452,
+        572.6,
+        383.989920965452
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "30": {
+      "page": 6,
+      "bbox": [
+        75,
+        490.9866154756271,
+        572.6,
+        505.9866154756271
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "31": {
+      "page": 6,
+      "bbox": [
+        75,
+        597.383732654993,
+        572.6,
+        612.383732654993
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "32": {
+      "page": 7,
+      "bbox": [
+        75,
+        137.3961959772835,
+        572.6,
+        152.3961959772835
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "33": {
+      "page": 7,
+      "bbox": [
+        75,
+        240.19341069569333,
+        572.6,
+        255.19341069569333
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "34": {
+      "page": 7,
+      "bbox": [
+        75,
+        297.79185007098914,
+        572.6,
+        312.79185007098914
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "35": {
+      "page": 7,
+      "bbox": [
+        75,
+        401.7890322763843,
+        572.6,
+        416.7890322763843
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "36": {
+      "page": 7,
+      "bbox": [
+        75,
+        519.785835163275,
+        572.6,
+        534.785835163275
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "37": {
+      "page": 7,
+      "bbox": [
+        75,
+        622.5830498816848,
+        572.6,
+        637.5830498816848
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "38": {
+      "page": 8,
+      "bbox": [
+        75,
+        135.39625016564128,
+        572.6,
+        150.39625016564128
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "39": {
+      "page": 8,
+      "bbox": [
+        75,
+        242.593345669664,
+        572.6,
+        257.593345669664
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "40": {
+      "page": 8,
+      "bbox": [
+        75,
+        350.1904303360152,
+        572.6,
+        365.1904303360152
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "41": {
+      "page": 8,
+      "bbox": [
+        75,
+        457.3875258400379,
+        572.6,
+        472.3875258400379
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "42": {
+      "page": 8,
+      "bbox": [
+        75,
+        564.5846213440606,
+        572.6,
+        579.5846213440606
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "43": {
+      "page": 9,
+      "bbox": [
+        75,
+        42.5987645054425,
+        572.6,
+        57.5987645054425
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "44": {
+      "page": 9,
+      "bbox": [
+        75,
+        142.9960442498817,
+        572.6,
+        157.9960442498817
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "45": {
+      "page": 9,
+      "bbox": [
+        75,
+        243.3933239943209,
+        572.6,
+        258.3933239943209
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "46": {
+      "page": 9,
+      "bbox": [
+        75,
+        358.190213582584,
+        572.6,
+        373.190213582584
+      ],
+      "method": "visually-checked-source-rule-and-number",
+      "optionLetters": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "47": {
+      "page": 9,
+      "bbox": [
+        75,
+        560.98472,
+        572.6,
+        575.98472
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    },
+    "48": {
+      "page": 9,
+      "bbox": [
+        75,
+        678.98152,
+        572.6,
+        693.98152
+      ],
+      "method": "visually-checked-source-rule-and-number"
+    }
+  },
+  "2026-04-mathematics-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        170,
+        498.35721614227083,
+        1214.75,
+        516.7558139534883
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        170,
+        692.3406292749657,
+        1214.75,
+        712.3390902872777
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        170,
+        890.3237004103967,
+        1214.75,
+        907.922366621067
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        170,
+        1081.1073871409028,
+        1214.75,
+        1103.1056771545827
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        170,
+        1276.2906976744184,
+        1214.75,
+        1298.688953488372
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "6": {
+      "page": 1,
+      "bbox": [
+        170,
+        1475.0737004103967,
+        1214.75,
+        1492.2724008207933
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        170,
+        129.18878248974008,
+        1214.75,
+        149.18724350205198
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        170,
+        333.97127222982215,
+        1214.75,
+        351.1699726402189
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        170,
+        526.3548221614227,
+        1214.75,
+        544.7534199726401
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        170,
+        723.1379958960327,
+        1214.75,
+        740.3366963064295
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "11": {
+      "page": 2,
+      "bbox": [
+        170,
+        915.921511627907,
+        1214.75,
+        935.5200068399453
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "12": {
+      "page": 2,
+      "bbox": [
+        170,
+        1107.905095759234,
+        1214.75,
+        1131.1032831737346
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "13": {
+      "page": 2,
+      "bbox": [
+        170,
+        1309.487859097127,
+        1214.75,
+        1327.8864569083446
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "14": {
+      "page": 2,
+      "bbox": [
+        170,
+        1503.471272229822,
+        1214.75,
+        1521.8698700410396
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        170,
+        130.78864569083447,
+        1214.75,
+        149.58720930232556
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "16": {
+      "page": 3,
+      "bbox": [
+        170,
+        324.7720588235294,
+        1214.75,
+        343.1706566347469
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "17": {
+      "page": 3,
+      "bbox": [
+        170,
+        555.9522913816689,
+        1214.75,
+        574.75085499316
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "18": {
+      "page": 3,
+      "bbox": [
+        170,
+        782.7329001367989,
+        1214.75,
+        801.53146374829
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "19": {
+      "page": 3,
+      "bbox": [
+        170,
+        976.7163132694938,
+        1214.75,
+        996.7147742818057
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "20": {
+      "page": 3,
+      "bbox": [
+        170,
+        1205.0967852257181,
+        1214.75,
+        1225.09524623803
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "21": {
+      "page": 3,
+      "bbox": [
+        170,
+        1429.87756497948,
+        1214.75,
+        1451.4758891928864
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "22": {
+      "page": 4,
+      "bbox": [
+        170,
+        65.19425444596443,
+        1214.75,
+        83.59285225718193
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "23": {
+      "page": 4,
+      "bbox": [
+        170,
+        259.17766757865934,
+        1214.75,
+        279.17612859097125
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "24": {
+      "page": 4,
+      "bbox": [
+        170,
+        487.1581737346101,
+        1214.75,
+        505.9567373461012
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "25": {
+      "page": 4,
+      "bbox": [
+        170,
+        684.3413132694938,
+        1214.75,
+        701.1400478796169
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "26": {
+      "page": 4,
+      "bbox": [
+        170,
+        873.1251709986319,
+        1214.75,
+        896.7233242134063
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "27": {
+      "page": 4,
+      "bbox": [
+        170,
+        1073.5080369357045,
+        1214.75,
+        1092.3066005471956
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "28": {
+      "page": 4,
+      "bbox": [
+        170,
+        1293.8891928864568,
+        1214.75,
+        1321.8869699042407
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "29": {
+      "page": 4,
+      "bbox": [
+        170,
+        1506.0,
+        1214.75,
+        1525.0695964432284
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "30": {
+      "page": 5,
+      "bbox": [
+        170,
+        129.18878248974008,
+        1214.75,
+        149.58720930232556
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "31": {
+      "page": 5,
+      "bbox": [
+        170,
+        326.37192202462376,
+        1214.75,
+        344.7705198358413
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "32": {
+      "page": 5,
+      "bbox": [
+        170,
+        516.7556429548563,
+        1214.75,
+        538.7539329685362
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "33": {
+      "page": 5,
+      "bbox": [
+        170,
+        716.7385430916552,
+        1214.75,
+        733.937243502052
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "34": {
+      "page": 5,
+      "bbox": [
+        170,
+        906.3223324213405,
+        1214.75,
+        929.5205198358412
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "35": {
+      "page": 5,
+      "bbox": [
+        170,
+        1112.704685362517,
+        1214.75,
+        1131.1032831737346
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "36": {
+      "page": 5,
+      "bbox": [
+        170,
+        1320.6869015047878,
+        1214.75,
+        1340.6853625170997
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "37": {
+      "page": 5,
+      "bbox": [
+        170,
+        1545.8676470588234,
+        1214.75,
+        1567.4659712722298
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "38": {
+      "page": 6,
+      "bbox": [
+        170,
+        132.38850889192886,
+        1214.75,
+        149.58720930232556
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "39": {
+      "page": 6,
+      "bbox": [
+        170,
+        325.0,
+        1214.75,
+        343.1706566347469
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "40": {
+      "page": 6,
+      "bbox": [
+        170,
+        519.9553693570451,
+        1214.75,
+        538.7539329685362
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "41": {
+      "page": 6,
+      "bbox": [
+        170,
+        756.3351573187414,
+        1214.75,
+        777.9334815321477
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "42": {
+      "page": 6,
+      "bbox": [
+        170,
+        951.9184336525308,
+        1214.75,
+        973.1167920656634
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "43": {
+      "page": 6,
+      "bbox": [
+        170,
+        1153.501196990424,
+        1214.75,
+        1179.4991450068399
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "44": {
+      "page": 6,
+      "bbox": [
+        170,
+        1403.079856361149,
+        1214.75,
+        1439.0769493844048
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "45": {
+      "page": 7,
+      "bbox": [
+        170,
+        64.79428864569083,
+        1214.75,
+        83.59285225718193
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "46": {
+      "page": 7,
+      "bbox": [
+        170,
+        291.97486320109437,
+        1214.75,
+        311.9733242134063
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "47": {
+      "page": 7,
+      "bbox": [
+        170,
+        483.9584473324213,
+        1214.75,
+        505.9567373461012
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "48": {
+      "page": 7,
+      "bbox": [
+        170,
+        721.5381326949384,
+        1214.75,
+        739.1367989056087
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "_sourceEnd": [
+      7,
+      1110
+    ]
+  },
+  "2026-04-physics-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        160,
+        310.773,
+        1214.75,
+        329.172
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        160,
+        515.156,
+        1214.75,
+        533.954
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        160,
+        817.93,
+        1214.75,
+        837.528
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        160,
+        1055.91,
+        1214.75,
+        1074.708
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        160,
+        1359.884,
+        1214.75,
+        1378.282
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "6": {
+      "page": 2,
+      "bbox": [
+        160,
+        65.194,
+        1214.75,
+        83.593
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        160,
+        302.774,
+        1214.75,
+        321.173
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        160,
+        501.157,
+        1214.75,
+        526.355
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        160,
+        745.136,
+        1214.75,
+        763.935
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        160,
+        1009.114,
+        1214.75,
+        1034.312
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "11": {
+      "page": 2,
+      "bbox": [
+        160,
+        1253.493,
+        1214.75,
+        1271.891
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "12": {
+      "page": 2,
+      "bbox": [
+        160,
+        1491.072,
+        1214.75,
+        1509.471
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "13": {
+      "page": 3,
+      "bbox": [
+        160,
+        139.188,
+        1214.75,
+        158.786
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        160,
+        377.968,
+        1214.75,
+        396.366
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        160,
+        987.515,
+        1214.75,
+        1005.914
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "16": {
+      "page": 3,
+      "bbox": [
+        160,
+        1225.095,
+        1214.75,
+        1243.894
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "17": {
+      "page": 3,
+      "bbox": [
+        160,
+        1462.675,
+        1214.75,
+        1481.473
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "18": {
+      "page": 4,
+      "bbox": [
+        160,
+        65.194,
+        1214.75,
+        83.593
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "19": {
+      "page": 4,
+      "bbox": [
+        160,
+        368.368,
+        1214.75,
+        387.167
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "20": {
+      "page": 4,
+      "bbox": [
+        160,
+        606.348,
+        1214.75,
+        624.747
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "21": {
+      "page": 4,
+      "bbox": [
+        160,
+        843.528,
+        1214.75,
+        862.326
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "22": {
+      "page": 4,
+      "bbox": [
+        160,
+        1080.707,
+        1214.75,
+        1099.906
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "23": {
+      "page": 4,
+      "bbox": [
+        160,
+        1318.687,
+        1214.75,
+        1337.486
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "24": {
+      "page": 4,
+      "bbox": [
+        160,
+        1550.267,
+        1214.75,
+        1575.065
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "25": {
+      "page": 5,
+      "bbox": [
+        160,
+        139.988,
+        1214.75,
+        158.786
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "26": {
+      "page": 5,
+      "bbox": [
+        160,
+        735.937,
+        1214.75,
+        754.335
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "27": {
+      "page": 5,
+      "bbox": [
+        160,
+        940.319,
+        1214.75,
+        959.118
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "28": {
+      "page": 5,
+      "bbox": [
+        160,
+        1179.899,
+        1214.75,
+        1198.298
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "29": {
+      "page": 5,
+      "bbox": [
+        160,
+        1449.076,
+        1214.75,
+        1467.475
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "30": {
+      "page": 6,
+      "bbox": [
+        160,
+        65.194,
+        1214.75,
+        83.593
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "31": {
+      "page": 6,
+      "bbox": [
+        160,
+        269.977,
+        1214.75,
+        288.375
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "32": {
+      "page": 6,
+      "bbox": [
+        160,
+        790.332,
+        1214.75,
+        809.131
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "33": {
+      "page": 6,
+      "bbox": [
+        160,
+        1061.109,
+        1214.75,
+        1079.508
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "34": {
+      "page": 6,
+      "bbox": [
+        160,
+        1298.689,
+        1214.75,
+        1317.087
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "35": {
+      "page": 6,
+      "bbox": [
+        160,
+        1529.869,
+        1214.75,
+        1555.067
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "36": {
+      "page": 7,
+      "bbox": [
+        160,
+        140.388,
+        1214.75,
+        158.786
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "37": {
+      "page": 7,
+      "bbox": [
+        160,
+        377.968,
+        1214.75,
+        396.366
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "38": {
+      "page": 7,
+      "bbox": [
+        160,
+        612.347,
+        1214.75,
+        633.946
+      ],
+      "method": "visually-checked-number-margin",
+      "practiceRevisionId": "2026-04-physics-paper-1-q38-practice-v1",
+      "practiceSupplement": {
+        "originalQuestionId": "2026-04-physics-paper-1-q38",
+        "addedOptionLetters": [
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "optionTexts": {
+        "A": "0 N/C",
+        "B": "9 × 10⁴ N/C",
+        "C": "4.5 × 10⁴ N/C",
+        "D": "1.8 × 10⁵ N/C"
+      },
+      "notes": "The original PDF prints only option A. Apply for China added practice options B–D at the site owner’s request; they are not original paper choices. The original question and option A remain unchanged."
+    },
+    "39": {
+      "page": 7,
+      "bbox": [
+        160,
+        821.93,
+        1214.75,
+        840.328
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "40": {
+      "page": 7,
+      "bbox": [
+        160,
+        1059.509,
+        1214.75,
+        1077.908
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "41": {
+      "page": 8,
+      "bbox": [
+        160,
+        201.183,
+        1214.75,
+        224.381
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "42": {
+      "page": 8,
+      "bbox": [
+        160,
+        443.562,
+        1214.75,
+        461.96
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "43": {
+      "page": 8,
+      "bbox": [
+        160,
+        681.142,
+        1214.75,
+        699.94
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "44": {
+      "page": 8,
+      "bbox": [
+        160,
+        951.518,
+        1214.75,
+        969.917
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "45": {
+      "page": 9,
+      "bbox": [
+        160,
+        205.582,
+        1214.75,
+        224.381
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "46": {
+      "page": 9,
+      "bbox": [
+        160,
+        926.721,
+        1214.75,
+        945.119
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "47": {
+      "page": 10,
+      "bbox": [
+        160,
+        140.388,
+        1214.75,
+        158.786
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "48": {
+      "page": 10,
+      "bbox": [
+        160,
+        443.562,
+        1214.75,
+        461.96
+      ],
+      "method": "visually-checked-number-margin"
+    },
+    "_sourceEnd": [
+      10,
+      1098.0
+    ]
+  },
+  "2026-01-physics-paper-2": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        90.2,
+        511.3,
+        106.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        151.8,
+        511.3,
+        167.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        214.2,
+        511.3,
+        230.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        276.6,
+        511.3,
+        292.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        339.1,
+        511.3,
+        355.1
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "6": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        401.4,
+        511.3,
+        417.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "7": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        495.0,
+        511.3,
+        511.0
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "8": {
+      "page": 1,
+      "bbox": [
+        90.0,
+        651.0,
+        511.3,
+        667.0
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        307.8,
+        511.3,
+        323.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "11": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        354.6,
+        511.3,
+        370.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "12": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        417.1,
+        511.3,
+        433.1
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "13": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        666.6,
+        511.3,
+        682.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        245.4,
+        511.3,
+        261.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "16": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        307.8,
+        511.3,
+        323.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "17": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        385.8,
+        511.3,
+        401.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "18": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        447.3,
+        511.3,
+        463.3
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "19": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        635.4,
+        511.3,
+        651.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "20": {
+      "page": 3,
+      "bbox": [
+        90.0,
+        697.8,
+        511.3,
+        713.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "21": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "22": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        136.2,
+        511.3,
+        152.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "23": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        323.4,
+        511.3,
+        339.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "24": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        401.4,
+        511.3,
+        417.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "25": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        588.6,
+        511.3,
+        604.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "26": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        651.0,
+        511.3,
+        667.0
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "27": {
+      "page": 4,
+      "bbox": [
+        90.0,
+        713.4,
+        511.3,
+        729.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "28": {
+      "page": 5,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "29": {
+      "page": 5,
+      "bbox": [
+        90.0,
+        120.6,
+        511.3,
+        136.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "30": {
+      "page": 5,
+      "bbox": [
+        90.0,
+        370.2,
+        511.3,
+        386.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "31": {
+      "page": 5,
+      "bbox": [
+        90.0,
+        619.8,
+        511.3,
+        635.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "32": {
+      "page": 5,
+      "bbox": [
+        90.0,
+        713.4,
+        511.3,
+        729.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "33": {
+      "page": 6,
+      "bbox": [
+        90.0,
+        89.4,
+        511.3,
+        105.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "34": {
+      "page": 6,
+      "bbox": [
+        90.0,
+        370.2,
+        511.3,
+        386.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "35": {
+      "page": 7,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "36": {
+      "page": 7,
+      "bbox": [
+        90.0,
+        307.8,
+        511.3,
+        323.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "37": {
+      "page": 7,
+      "bbox": [
+        90.0,
+        510.6,
+        511.3,
+        526.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "38": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "39": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        136.2,
+        511.3,
+        152.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "40": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        214.2,
+        511.3,
+        230.2
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "41": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        463.8,
+        511.3,
+        479.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "42": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        557.4,
+        511.3,
+        573.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "43": {
+      "page": 8,
+      "bbox": [
+        90.0,
+        744.6,
+        511.3,
+        760.6
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "44": {
+      "page": 9,
+      "bbox": [
+        90.0,
+        339.1,
+        511.3,
+        355.1
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "45": {
+      "page": 9,
+      "bbox": [
+        90.0,
+        417.1,
+        511.3,
+        433.1
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "46": {
+      "page": 10,
+      "bbox": [
+        90.0,
+        73.8,
+        511.3,
+        89.8
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "47": {
+      "page": 10,
+      "bbox": [
+        90.0,
+        323.4,
+        511.3,
+        339.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    },
+    "48": {
+      "page": 10,
+      "bbox": [
+        90.0,
+        635.4,
+        511.3,
+        651.4
+      ],
+      "method": "visually-checked-printed-label-and-first-stem-line"
+    }
+  },
+  "2026-04-chemistry-paper-2": {
+    "45": {
+      "page": 9,
+      "bbox": [
+        54.0,
+        539.5,
+        567.0,
+        550.0
+      ],
+      "method": "visually-checked-pasted-source-label"
+    },
+    "46": {
+      "page": 10,
+      "bbox": [
+        41.0,
+        24.0,
+        574.0,
+        33.0
+      ],
+      "method": "visually-checked-pasted-source-label"
+    },
+    "47": {
+      "page": 10,
+      "bbox": [
+        41.0,
+        188.0,
+        574.0,
+        197.0
+      ],
+      "method": "visually-checked-pasted-source-label"
+    }
+  },
+  "2026-03-physics-paper-1": {
+    "_sourceEnd": [
+      10,
+      841.95
+    ],
+    "_fullPageBody": true,
+    "1": {
+      "page": 1,
+      "bbox": [
+        0,
+        133.1847,
+        595.3,
+        143.1847
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            130.1847,
+            595.3,
+            224.7447
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        0,
+        227.7447,
+        595.3,
+        237.7447
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            224.7447,
+            595.3,
+            330.3447
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        0,
+        333.3447,
+        595.3,
+        343.3447
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            330.3447,
+            595.3,
+            444.5067
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        0,
+        447.5067,
+        595.3,
+        457.5067
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            444.5067,
+            595.3,
+            538.5987
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        0,
+        541.5987,
+        595.3,
+        551.5987
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            538.5987,
+            595.3,
+            644.9847
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "6": {
+      "page": 1,
+      "bbox": [
+        0,
+        647.9847,
+        595.3,
+        657.9847
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            644.9847,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "7": {
+      "page": 2,
+      "bbox": [
+        0,
+        120.6,
+        595.3,
+        267.75
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            90,
+            140,
+            260,
+            225
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            256.71999999999997,
+            595.3,
+            345.7037
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "8": {
+      "page": 2,
+      "bbox": [
+        0,
+        348.7037,
+        595.3,
+        358.7037
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            345.7037,
+            595.3,
+            451.069
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "9": {
+      "page": 2,
+      "bbox": [
+        0,
+        454.069,
+        595.3,
+        464.069
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            451.069,
+            595.3,
+            475.7
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            89.88,
+            497,
+            401.64,
+            637.08
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "10": {
+      "page": 2,
+      "bbox": [
+        0,
+        646.3033,
+        595.3,
+        656.3033
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            643.3033,
+            595.3,
+            740.0247
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "11": {
+      "page": 2,
+      "bbox": [
+        0,
+        743.0247,
+        595.3,
+        753.0247
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            740.0247,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "12": {
+      "page": 3,
+      "bbox": [
+        0,
+        73.08,
+        595.3,
+        268.59
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            90,
+            103,
+            315,
+            209
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            257.44,
+            595.3,
+            344.6844
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "13": {
+      "page": 3,
+      "bbox": [
+        0,
+        347.6844,
+        595.3,
+        357.6844
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            344.6844,
+            595.3,
+            455.5037
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "14": {
+      "page": 3,
+      "bbox": [
+        0,
+        458.5037,
+        595.3,
+        468.5037
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            455.5037,
+            595.3,
+            562.5447
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "15": {
+      "page": 3,
+      "bbox": [
+        0,
+        565.5447,
+        595.3,
+        575.5447
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            562.5447,
+            595.3,
+            672.0
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "16": {
+      "page": 3,
+      "bbox": [
+        0,
+        675.0,
+        595.3,
+        753.474
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            742.24,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "17": {
+      "page": 4,
+      "bbox": [
+        0,
+        73.604,
+        595.3,
+        83.604
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            70.604,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "18": {
+      "page": 5,
+      "bbox": [
+        0,
+        77.9847,
+        595.3,
+        87.9847
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            74.9847,
+            595.3,
+            183.4647
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "19": {
+      "page": 5,
+      "bbox": [
+        0,
+        186.4647,
+        595.3,
+        196.4647
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            183.4647,
+            595.3,
+            274.604
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "20": {
+      "page": 5,
+      "bbox": [
+        0,
+        277.604,
+        595.3,
+        287.604
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            274.604,
+            595.3,
+            371.5467
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "21": {
+      "page": 5,
+      "bbox": [
+        0,
+        374.5467,
+        595.3,
+        384.5467
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            371.5467,
+            595.3,
+            464.563
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "22": {
+      "page": 5,
+      "bbox": [
+        0,
+        467.563,
+        595.3,
+        477.563
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            464.563,
+            595.3,
+            558.057
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "23": {
+      "page": 5,
+      "bbox": [
+        0,
+        561.057,
+        595.3,
+        571.057
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            558.057,
+            595.3,
+            647.7447
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "24": {
+      "page": 5,
+      "bbox": [
+        0,
+        650.7447,
+        595.3,
+        660.7447
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            647.7447,
+            595.3,
+            744.044
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "25": {
+      "page": 5,
+      "bbox": [
+        0,
+        747.044,
+        595.3,
+        757.044
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0,
+            744.044,
+            595.3,
+            841.95
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            0,
+            595.3,
+            152.563
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "26": {
+      "page": 6,
+      "bbox": [
+        0,
+        155.563,
+        595.3,
+        165.563
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            152.563,
+            595.3,
+            244.7197
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "27": {
+      "page": 6,
+      "bbox": [
+        0,
+        247.7197,
+        595.3,
+        257.7197
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            244.7197,
+            595.3,
+            329.967
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "28": {
+      "page": 6,
+      "bbox": [
+        0,
+        332.967,
+        595.3,
+        342.967
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            329.967,
+            595.3,
+            414.6
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "29": {
+      "page": 6,
+      "bbox": [
+        0,
+        417.6,
+        595.3,
+        647.429
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            90,
+            465,
+            340,
+            596
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            636.16,
+            595.3,
+            753.2247
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "30": {
+      "page": 6,
+      "bbox": [
+        0,
+        756.2247,
+        595.3,
+        766.2247
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            753.2247,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "31": {
+      "page": 7,
+      "bbox": [
+        0,
+        93.404,
+        595.3,
+        103.404
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            90.404,
+            595.3,
+            184.526
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "32": {
+      "page": 7,
+      "bbox": [
+        0,
+        187.526,
+        595.3,
+        197.526
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            184.526,
+            595.3,
+            278.64
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "33": {
+      "page": 7,
+      "bbox": [
+        0,
+        281.64,
+        595.3,
+        497.31
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            90,
+            330,
+            275,
+            438
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            486.03999999999996,
+            595.3,
+            613.08
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "34": {
+      "page": 7,
+      "bbox": [
+        0,
+        616.08,
+        595.3,
+        801.75
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            90,
+            637,
+            320,
+            747
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            790.48,
+            595.3,
+            841.95
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            0,
+            0,
+            595.3,
+            104.6667
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "35": {
+      "page": 8,
+      "bbox": [
+        0,
+        107.6667,
+        595.3,
+        117.6667
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            0,
+            104.6667,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "37": {
+      "page": 9,
+      "bbox": [
+        0,
+        77.2044,
+        595.3,
+        87.2044
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0,
+            74.2044,
+            595.3,
+            182.9197
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "38": {
+      "page": 9,
+      "bbox": [
+        0,
+        185.9197,
+        595.3,
+        195.9197
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0,
+            182.9197,
+            595.3,
+            274.4247
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "39": {
+      "page": 9,
+      "bbox": [
+        0,
+        277.4247,
+        595.3,
+        287.4247
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0,
+            274.4247,
+            595.3,
+            367.56
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "40": {
+      "page": 9,
+      "bbox": [
+        0,
+        370.56,
+        595.3,
+        592.469
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            90,
+            405,
+            300,
+            535
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            0,
+            581.4399999999999,
+            595.3,
+            679.124
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "41": {
+      "page": 9,
+      "bbox": [
+        0,
+        682.124,
+        595.3,
+        692.124
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0,
+            679.124,
+            595.3,
+            841.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "42": {
+      "page": 10,
+      "bbox": [
+        0,
+        124.5433,
+        595.3,
+        134.5433
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0,
+            121.5433,
+            595.3,
+            213.073
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "43": {
+      "page": 10,
+      "bbox": [
+        0,
+        216.073,
+        595.3,
+        226.073
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0,
+            213.073,
+            595.3,
+            307.1847
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "44": {
+      "page": 10,
+      "bbox": [
+        0,
+        310.1847,
+        595.3,
+        320.1847
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0,
+            307.1847,
+            595.3,
+            413.16
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "46": {
+      "page": 10,
+      "bbox": [
+        0,
+        416.16,
+        595.3,
+        612.269
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            90,
+            465,
+            340,
+            542
+          ]
+        },
+        {
+          "page": 10,
+          "bbox": [
+            0,
+            601.0,
+            595.3,
+            761.0797
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    },
+    "48": {
+      "page": 10,
+      "bbox": [
+        0,
+        764.0797,
+        595.3,
+        774.0797
+      ],
+      "method": "visually-reviewed-English-source-and-original-diagram-regions",
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0,
+            761.0797,
+            595.3,
+            838.95
+          ]
+        }
+      ],
+      "assetRevision": "source-review-v2"
+    }
+  },
+  "2026-01-mathematics-paper-2": {
+    "6": {
+      "page": 1,
+      "bbox": [
+        0,
+        769.693015929458,
+        594.96,
+        784.693015929458
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            766.69,
+            594.96,
+            840.96
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            32.0,
+            594.96,
+            104.5
+          ]
+        }
+      ],
+      "assetRevision": "footer-source-v2",
+      "method": "visually-verified-original-page-edge-ink"
+    },
+    "28": {
+      "page": 5,
+      "bbox": [
+        0,
+        793.7503269270699,
+        594.96,
+        808.7503269270699
+      ],
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            790.75,
+            594.96,
+            840.96
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            32.0,
+            594.96,
+            129.94
+          ]
+        }
+      ],
+      "assetRevision": "footer-source-v2",
+      "method": "visually-verified-original-page-edge-ink"
+    }
+  },
+  "2025-12-chemistry-paper-1": {
+    "9": {
+      "page": 1,
+      "bbox": [
+        0,
+        738.849395,
+        595.3,
+        753.849395
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            735.85,
+            595.3,
+            841.9
+          ]
+        }
+      ],
+      "assetRevision": "footer-source-v2",
+      "method": "visually-verified-original-page-edge-ink"
+    },
+    "21": {
+      "page": 3,
+      "bbox": [
+        0,
+        747.919814,
+        595.3,
+        762.919814
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            744.92,
+            595.3,
+            841.9
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            32.0,
+            595.3,
+            806.9
+          ]
+        }
+      ],
+      "assetRevision": "footer-source-v2",
+      "method": "visually-verified-original-page-edge-ink"
+    },
+    "48": {
+      "page": 9,
+      "bbox": [
+        0,
+        520.0839679999999,
+        595.3,
+        535.0839679999999
+      ],
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0.0,
+            517.08,
+            595.3,
+            838.9
+          ]
+        }
+      ],
+      "assetRevision": "footer-source-v2",
+      "method": "visually-verified-original-page-edge-ink"
+    }
+  },
+  "2025-12-mathematics-paper-2": {
+    "12": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        466.2604,
+        470.16895,
+        477.09704999999997
+      ],
+      "printedNumber": "12",
+      "notes": "The original prints 12 for this source position. The repeated printed label is preserved."
+    },
+    "13": {
+      "page": 2,
+      "bbox": [
+        90.0,
+        545.36605,
+        358.44995,
+        555.8160499999999
+      ],
+      "printedNumber": "12",
+      "notes": "The original prints 12 for this source position. The repeated printed label is preserved."
+    }
+  },
+  "2025-12-chinese-stem-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        54,
+        115.76143520000005,
+        562,
+        120.76143520000005
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            115.76143520000005,
+            562,
+            177.3784352
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        54,
+        176.3784352,
+        562,
+        181.3784352
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            176.3784352,
+            562,
+            237.91143520000003
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        54,
+        236.91143520000003,
+        562,
+        241.91143520000003
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            236.91143520000003,
+            562,
+            298.61243520000005
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "page": 1,
+      "bbox": [
+        54,
+        297.61243520000005,
+        562,
+        302.61243520000005
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            297.61243520000005,
+            562,
+            359.46843520000004
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "page": 1,
+      "bbox": [
+        54,
+        358.46843520000004,
+        562,
+        363.46843520000004
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            358.46843520000004,
+            562,
+            420.31143520000006
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "page": 1,
+      "bbox": [
+        54,
+        419.31143520000006,
+        562,
+        424.31143520000006
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            419.31143520000006,
+            562,
+            482.5
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "page": 1,
+      "bbox": [
+        54,
+        483.6424352,
+        562,
+        488.6424352
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            483.6424352,
+            562,
+            502.6225552
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            575,
+            562,
+            629
+          ]
+        }
+      ]
+    },
+    "12": {
+      "page": 1,
+      "bbox": [
+        54,
+        502.1225552,
+        562,
+        507.1225552
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            502.1225552,
+            562,
+            521.7014352000001
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            575,
+            562,
+            629
+          ]
+        }
+      ]
+    },
+    "13": {
+      "page": 1,
+      "bbox": [
+        54,
+        521.2014352000001,
+        562,
+        526.2014352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            521.2014352000001,
+            562,
+            540.4814352000001
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            575,
+            562,
+            629
+          ]
+        }
+      ]
+    },
+    "14": {
+      "page": 1,
+      "bbox": [
+        54,
+        539.9814352000001,
+        562,
+        544.9814352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            539.9814352000001,
+            562,
+            559.2604352000001
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            575,
+            562,
+            629
+          ]
+        }
+      ]
+    },
+    "15": {
+      "page": 1,
+      "bbox": [
+        54,
+        558.7604352000001,
+        562,
+        563.7604352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            558.7604352000001,
+            562,
+            574.8710527999999
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            575,
+            562,
+            629
+          ]
+        }
+      ]
+    },
+    "16": {
+      "page": 1,
+      "bbox": [
+        54,
+        640.7154352,
+        562,
+        645.7154352
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            640.7154352,
+            562,
+            659.9944352
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            72,
+            562,
+            127
+          ]
+        }
+      ]
+    },
+    "17": {
+      "page": 1,
+      "bbox": [
+        54,
+        659.4944352,
+        562,
+        664.4944352
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            659.4944352,
+            562,
+            678.7744352000001
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            72,
+            562,
+            127
+          ]
+        }
+      ]
+    },
+    "18": {
+      "page": 1,
+      "bbox": [
+        54,
+        678.2744352000001,
+        562,
+        683.2744352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            678.2744352000001,
+            562,
+            697.5544352000001
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            72,
+            562,
+            127
+          ]
+        }
+      ]
+    },
+    "19": {
+      "page": 1,
+      "bbox": [
+        54,
+        697.0544352000001,
+        562,
+        702.0544352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            697.0544352000001,
+            562,
+            716.3334352
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            72,
+            562,
+            127
+          ]
+        }
+      ]
+    },
+    "20": {
+      "page": 1,
+      "bbox": [
+        54,
+        715.8334352,
+        562,
+        720.8334352
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            54,
+            715.8334352,
+            562,
+            731.9440528
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            72,
+            562,
+            127
+          ]
+        }
+      ]
+    },
+    "21": {
+      "page": 2,
+      "bbox": [
+        54,
+        138.0194352000001,
+        562,
+        143.0194352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            138.0194352000001,
+            562,
+            157.29943520000006
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            229,
+            562,
+            283
+          ]
+        }
+      ]
+    },
+    "22": {
+      "page": 2,
+      "bbox": [
+        54,
+        156.79943520000006,
+        562,
+        161.79943520000006
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            156.79943520000006,
+            562,
+            176.07843520000006
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            229,
+            562,
+            283
+          ]
+        }
+      ]
+    },
+    "23": {
+      "page": 2,
+      "bbox": [
+        54,
+        175.57843520000006,
+        562,
+        180.57843520000006
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            175.57843520000006,
+            562,
+            194.85843520000003
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            229,
+            562,
+            283
+          ]
+        }
+      ]
+    },
+    "24": {
+      "page": 2,
+      "bbox": [
+        54,
+        194.35843520000003,
+        562,
+        199.35843520000003
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            194.35843520000003,
+            562,
+            213.6384352
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            229,
+            562,
+            283
+          ]
+        }
+      ]
+    },
+    "25": {
+      "page": 2,
+      "bbox": [
+        54,
+        213.1384352,
+        562,
+        218.1384352
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            213.1384352,
+            562,
+            229.24905279999996
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            229,
+            562,
+            283
+          ]
+        }
+      ]
+    },
+    "34": {
+      "page": 2,
+      "bbox": [
+        54,
+        283,
+        562,
+        288
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            283,
+            562,
+            404
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 34."
+    },
+    "35": {
+      "page": 2,
+      "bbox": [
+        54,
+        283,
+        562,
+        288
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            283,
+            562,
+            404
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 35."
+    },
+    "36": {
+      "page": 2,
+      "bbox": [
+        54,
+        283,
+        562,
+        288
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            283,
+            562,
+            404
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 36."
+    },
+    "37": {
+      "page": 2,
+      "bbox": [
+        54,
+        283,
+        562,
+        288
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            283,
+            562,
+            404
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 37."
+    },
+    "39": {
+      "page": 2,
+      "bbox": [
+        54,
+        414,
+        562,
+        419
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            414,
+            562,
+            524
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 39."
+    },
+    "40": {
+      "page": 2,
+      "bbox": [
+        54,
+        414,
+        562,
+        419
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            414,
+            562,
+            524
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 40."
+    },
+    "41": {
+      "page": 2,
+      "bbox": [
+        54,
+        414,
+        562,
+        419
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            414,
+            562,
+            524
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 41."
+    },
+    "42": {
+      "page": 2,
+      "bbox": [
+        54,
+        414,
+        562,
+        419
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            414,
+            562,
+            524
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 42."
+    },
+    "43": {
+      "page": 2,
+      "bbox": [
+        54,
+        414,
+        562,
+        419
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            414,
+            562,
+            524
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 43."
+    },
+    "44": {
+      "page": 2,
+      "bbox": [
+        54,
+        534,
+        562,
+        539
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            534,
+            562,
+            626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 44."
+    },
+    "45": {
+      "page": 2,
+      "bbox": [
+        54,
+        534,
+        562,
+        539
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            534,
+            562,
+            626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 45."
+    },
+    "46": {
+      "page": 2,
+      "bbox": [
+        54,
+        534,
+        562,
+        539
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            534,
+            562,
+            626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 46."
+    },
+    "47": {
+      "page": 2,
+      "bbox": [
+        54,
+        534,
+        562,
+        539
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            534,
+            562,
+            626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 47."
+    },
+    "48": {
+      "page": 2,
+      "bbox": [
+        54,
+        534,
+        562,
+        539
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            534,
+            562,
+            626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Read the original shared passage and answer its printed blank 48."
+    },
+    "71": {
+      "page": 2,
+      "bbox": [
+        54,
+        717.1024352000001,
+        562,
+        722.1024352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            717.1024352000001,
+            562,
+            770
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            636,
+            562,
+            710
+          ]
+        }
+      ]
+    },
+    "72": {
+      "page": 3,
+      "bbox": [
+        54,
+        70.27543520000006,
+        562,
+        75.27543520000006
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            70.27543520000006,
+            562,
+            123
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            54,
+            636,
+            562,
+            710
+          ]
+        }
+      ]
+    },
+    "73": {
+      "page": 3,
+      "bbox": [
+        54,
+        402.25943520000004,
+        562,
+        407.25943520000004
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            402.25943520000004,
+            562,
+            455
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            134,
+            562,
+            395
+          ]
+        }
+      ]
+    },
+    "74": {
+      "page": 3,
+      "bbox": [
+        54,
+        462.99543520000003,
+        562,
+        467.99543520000003
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            462.99543520000003,
+            562,
+            516
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            134,
+            562,
+            395
+          ]
+        }
+      ]
+    },
+    "75": {
+      "page": 3,
+      "bbox": [
+        54,
+        523.7204352000001,
+        562,
+        528.7204352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            523.7204352000001,
+            562,
+            576
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            134,
+            562,
+            395
+          ]
+        }
+      ]
+    },
+    "76": {
+      "page": 3,
+      "bbox": [
+        54,
+        686.3884352,
+        562,
+        691.3884352
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            686.3884352,
+            562,
+            739
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            587,
+            562,
+            679
+          ]
+        }
+      ]
+    },
+    "77": {
+      "page": 3,
+      "bbox": [
+        54,
+        747.0174352,
+        562,
+        752.0174352
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            747.0174352,
+            562,
+            765
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            72,
+            562,
+            108
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            54,
+            587,
+            562,
+            679
+          ]
+        }
+      ]
+    },
+    "78": {
+      "page": 4,
+      "bbox": [
+        54,
+        390.5034352,
+        562,
+        395.5034352
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            390.5034352,
+            562,
+            443
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            119,
+            562,
+            380
+          ]
+        }
+      ]
+    },
+    "79": {
+      "page": 4,
+      "bbox": [
+        54,
+        451.25143520000006,
+        562,
+        456.25143520000006
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            451.25143520000006,
+            562,
+            504
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            119,
+            562,
+            380
+          ]
+        }
+      ]
+    },
+    "80": {
+      "page": 4,
+      "bbox": [
+        54,
+        512.0004352000001,
+        562,
+        517.0004352000001
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            512.0004352000001,
+            562,
+            565
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            54,
+            119,
+            562,
+            380
+          ]
+        }
+      ]
+    }
+  },
+  "2026-06-mathematics-paper-1": {
+    "1": {
+      "page": 1,
+      "bbox": [
+        0.0,
+        188.00930235947132,
+        595.44,
+        193.00930235947132
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            188.00930235947132,
+            595.44,
+            331.0827323334191
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "page": 1,
+      "bbox": [
+        0.0,
+        470.85000044955194,
+        595.44,
+        475.85000044955194
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            470.85000044955194,
+            595.44,
+            615.2129033242362
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "page": 1,
+      "bbox": [
+        0.0,
+        738.99767484801,
+        595.44,
+        743.99767484801
+      ],
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            738.99767484801,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            188.00930243287402
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "page": 2,
+      "bbox": [
+        0.0,
+        327.48614797143557,
+        595.44,
+        332.48614797143557
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            327.48614797143557,
+            595.44,
+            484.13738152907604
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "page": 2,
+      "bbox": [
+        0.0,
+        607.984884110542,
+        595.44,
+        612.984884110542
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            607.984884110542,
+            595.44,
+            749.8850094160595
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "page": 3,
+      "bbox": [
+        0.0,
+        176.8292222503862,
+        595.44,
+        181.8292222503862
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            176.8292222503862,
+            595.44,
+            327.4861479092776
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "page": 3,
+      "bbox": [
+        0.0,
+        467.1767444777046,
+        595.44,
+        472.1767444777046
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            467.1767444777046,
+            595.44,
+            681.4500001160384
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "page": 4,
+      "bbox": [
+        0.0,
+        121.8906980450237,
+        595.44,
+        126.8906980450237
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            121.8906980450237,
+            595.44,
+            269.9407968486893
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "page": 4,
+      "bbox": [
+        0.0,
+        416.9755817849604,
+        595.44,
+        421.9755817849604
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            416.9755817849604,
+            595.44,
+            558.8664136630589
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "page": 4,
+      "bbox": [
+        0.0,
+        705.7303240318715,
+        595.44,
+        710.7303240318715
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            705.7303240318715,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            173.2326374480129
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "page": 5,
+      "bbox": [
+        0.0,
+        332.49069812397056,
+        595.44,
+        337.49069812397056
+      ],
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            332.49069812397056,
+            595.44,
+            476.94421242716334
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "12": {
+      "page": 5,
+      "bbox": [
+        0.0,
+        599.2280834740942,
+        595.44,
+        604.2280834740942
+      ],
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            599.2280834740942,
+            595.44,
+            742.6709303485967
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "13": {
+      "page": 6,
+      "bbox": [
+        0.0,
+        158.44667953998498,
+        595.44,
+        163.44667953998498
+      ],
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            158.44667953998498,
+            595.44,
+            319.0220932704821
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "14": {
+      "page": 6,
+      "bbox": [
+        0.0,
+        451.02794043188106,
+        595.44,
+        456.02794043188106
+      ],
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            451.02794043188106,
+            595.44,
+            617.6106263361082
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "15": {
+      "page": 6,
+      "bbox": [
+        0.0,
+        735.3244189942628,
+        595.44,
+        740.3244189942628
+      ],
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            735.3244189942628,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            196.41062627220612
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "16": {
+      "page": 7,
+      "bbox": [
+        0.0,
+        293.1187853004945,
+        595.44,
+        298.1187853004945
+      ],
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0.0,
+            293.1187853004945,
+            595.44,
+            436.56627943311037
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "17": {
+      "page": 7,
+      "bbox": [
+        0.0,
+        540.4838708428795,
+        595.44,
+        545.4838708428795
+      ],
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0.0,
+            540.4838708428795,
+            595.44,
+            687.5442122684343
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "18": {
+      "page": 8,
+      "bbox": [
+        0.0,
+        125.56395378901044,
+        595.44,
+        130.56395378901044
+      ],
+      "stemBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            0.0,
+            125.56395378901044,
+            595.44,
+            268.74193585814595
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "19": {
+      "page": 8,
+      "bbox": [
+        0.0,
+        392.4872095837803,
+        595.44,
+        397.4872095837803
+      ],
+      "stemBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            0.0,
+            392.4872095837803,
+            595.44,
+            534.2471907787715
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "20": {
+      "page": 8,
+      "bbox": [
+        0.0,
+        660.634884002385,
+        595.44,
+        665.634884002385
+      ],
+      "stemBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            0.0,
+            660.634884002385,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            115.40866391293694
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "21": {
+      "page": 9,
+      "bbox": [
+        0.0,
+        233.175711639453,
+        595.44,
+        238.175711639453
+      ],
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0.0,
+            233.175711639453,
+            595.44,
+            413.30232565661987
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "22": {
+      "page": 9,
+      "bbox": [
+        0.0,
+        552.8721058889121,
+        595.44,
+        557.8721058889121
+      ],
+      "stemBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            0.0,
+            552.8721058889121,
+            595.44,
+            707.1256167047734
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "23": {
+      "page": 10,
+      "bbox": [
+        0.0,
+        141.4813957384489,
+        595.44,
+        146.4813957384489
+      ],
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0.0,
+            141.4813957384489,
+            595.44,
+            355.75465149310236
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "24": {
+      "page": 10,
+      "bbox": [
+        0.0,
+        498.92333980142286,
+        595.44,
+        503.92333980142286
+      ],
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0.0,
+            498.92333980142286,
+            595.44,
+            639.8197675933509
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "25": {
+      "page": 10,
+      "bbox": [
+        0.0,
+        745.089563424852,
+        595.44,
+        750.089563424852
+      ],
+      "stemBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            0.0,
+            745.089563424852,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            202.49230734100195
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "26": {
+      "page": 11,
+      "bbox": [
+        0.0,
+        315.3488375009605,
+        595.44,
+        320.3488375009605
+      ],
+      "stemBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            0.0,
+            315.3488375009605,
+            595.44,
+            496.4620021952191
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "page": 11,
+      "bbox": [
+        0.0,
+        637.1920301279335,
+        595.44,
+        642.1920301279335
+      ],
+      "stemBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            0.0,
+            637.1920301279335,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            94.90702089863426
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "page": 12,
+      "bbox": [
+        0.0,
+        221.06860483058264,
+        595.44,
+        226.06860483058264
+      ],
+      "stemBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            0.0,
+            221.06860483058264,
+            595.44,
+            374.12093029285745
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "page": 12,
+      "bbox": [
+        0.0,
+        497.7244784775488,
+        595.44,
+        502.7244784775488
+      ],
+      "stemBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            0.0,
+            497.7244784775488,
+            595.44,
+            650.7791271191593
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "page": 13,
+      "bbox": [
+        0.0,
+        70.46511639190663,
+        595.44,
+        75.46511639190663
+      ],
+      "stemBoxes": [
+        {
+          "page": 13,
+          "bbox": [
+            0.0,
+            70.46511639190663,
+            595.44,
+            233.1757116324511
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "page": 13,
+      "bbox": [
+        0.0,
+        369.04667894248286,
+        595.44,
+        374.04667894248286
+      ],
+      "stemBoxes": [
+        {
+          "page": 13,
+          "bbox": [
+            0.0,
+            369.04667894248286,
+            595.44,
+            550.2606125825561
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "page": 13,
+      "bbox": [
+        0.0,
+        683.8988373540303,
+        595.44,
+        688.8988373540303
+      ],
+      "stemBoxes": [
+        {
+          "page": 13,
+          "bbox": [
+            0.0,
+            683.8988373540303,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 14,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            148.82790709278265
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "page": 14,
+      "bbox": [
+        0.0,
+        271.0867578532742,
+        595.44,
+        276.0867578532742
+      ],
+      "stemBoxes": [
+        {
+          "page": 14,
+          "bbox": [
+            0.0,
+            271.0867578532742,
+            595.44,
+            450.0348837757478
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "page": 14,
+      "bbox": [
+        0.0,
+        560.0652750785174,
+        595.44,
+        565.0652750785174
+      ],
+      "stemBoxes": [
+        {
+          "page": 14,
+          "bbox": [
+            0.0,
+            560.0652750785174,
+            595.44,
+            726.1113354888454
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "35": {
+      "page": 15,
+      "bbox": [
+        0.0,
+        181.8872095837803,
+        595.44,
+        186.8872095837803
+      ],
+      "stemBoxes": [
+        {
+          "page": 15,
+          "bbox": [
+            0.0,
+            181.8872095837803,
+            595.44,
+            339.8372095320601
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "36": {
+      "page": 15,
+      "bbox": [
+        0.0,
+        480.54079687495806,
+        595.44,
+        485.54079687495806
+      ],
+      "stemBoxes": [
+        {
+          "page": 15,
+          "bbox": [
+            0.0,
+            480.54079687495806,
+            595.44,
+            650.7791273403146
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "37": {
+      "page": 16,
+      "bbox": [
+        0.0,
+        115.68728643672408,
+        595.44,
+        120.68728643672408
+      ],
+      "stemBoxes": [
+        {
+          "page": 16,
+          "bbox": [
+            0.0,
+            115.68728643672408,
+            595.44,
+            280.69970896463775
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "38": {
+      "page": 16,
+      "bbox": [
+        0.0,
+        405.7244512975724,
+        595.44,
+        410.7244512975724
+      ],
+      "stemBoxes": [
+        {
+          "page": 16,
+          "bbox": [
+            0.0,
+            405.7244512975724,
+            595.44,
+            572.4535104561888
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "39": {
+      "page": 16,
+      "bbox": [
+        0.0,
+        724.304651463429,
+        595.44,
+        729.304651463429
+      ],
+      "stemBoxes": [
+        {
+          "page": 16,
+          "bbox": [
+            0.0,
+            724.304651463429,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 17,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            211.19658426378814
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "40": {
+      "page": 17,
+      "bbox": [
+        0.0,
+        341.061628198635,
+        595.44,
+        346.061628198635
+      ],
+      "stemBoxes": [
+        {
+          "page": 17,
+          "bbox": [
+            0.0,
+            341.061628198635,
+            595.44,
+            527.1732558381607
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "41": {
+      "page": 17,
+      "bbox": [
+        0.0,
+        666.7569770256407,
+        595.44,
+        671.7569770256407
+      ],
+      "stemBoxes": [
+        {
+          "page": 17,
+          "bbox": [
+            0.0,
+            666.7569770256407,
+            595.44,
+            807.4
+          ]
+        },
+        {
+          "page": 18,
+          "bbox": [
+            0.0,
+            32.0,
+            595.44,
+            130.4616279311838
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "42": {
+      "page": 18,
+      "bbox": [
+        0.0,
+        252.7571158921141,
+        595.44,
+        257.7571158921141
+      ],
+      "stemBoxes": [
+        {
+          "page": 18,
+          "bbox": [
+            0.0,
+            252.7571158921141,
+            595.44,
+            410.85348844731755
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "43": {
+      "page": 18,
+      "bbox": [
+        0.0,
+        534.4895634872963,
+        595.44,
+        539.4895634872963
+      ],
+      "stemBoxes": [
+        {
+          "page": 18,
+          "bbox": [
+            0.0,
+            534.4895634872963,
+            595.44,
+            707.1256167353838
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "44": {
+      "page": 19,
+      "bbox": [
+        0.0,
+        196.4106260450877,
+        595.44,
+        201.4106260450877
+      ],
+      "stemBoxes": [
+        {
+          "page": 19,
+          "bbox": [
+            0.0,
+            196.4106260450877,
+            595.44,
+            410.85348843239234
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "45": {
+      "page": 19,
+      "bbox": [
+        0.0,
+        544.3151165884539,
+        595.44,
+        549.3151165884539
+      ],
+      "stemBoxes": [
+        {
+          "page": 19,
+          "bbox": [
+            0.0,
+            544.3151165884539,
+            595.44,
+            719.2044259369213
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "46": {
+      "page": 20,
+      "bbox": [
+        0.0,
+        168.41860476790401,
+        595.44,
+        173.41860476790401
+      ],
+      "stemBoxes": [
+        {
+          "page": 20,
+          "bbox": [
+            0.0,
+            168.41860476790401,
+            595.44,
+            323.889563743802
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "47": {
+      "page": 20,
+      "bbox": [
+        0.0,
+        452.4837212308708,
+        595.44,
+        457.4837212308708
+      ],
+      "stemBoxes": [
+        {
+          "page": 20,
+          "bbox": [
+            0.0,
+            452.4837212308708,
+            595.44,
+            610.4174572708708
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "48": {
+      "page": 21,
+      "bbox": [
+        0.0,
+        72.91395375006019,
+        595.44,
+        77.91395375006019
+      ],
+      "stemBoxes": [
+        {
+          "page": 21,
+          "bbox": [
+            0.0,
+            72.91395375006019,
+            595.44,
+            376.56976766261494
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-06-chinese-humanities-paper-1": {
+    "2": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            448.372768431385,
+            1240.5,
+            485.27678628852783
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "page": 1,
+      "bbox": [
+        185.947641575235,
+        477.0130817155758,
+        537.4650946102886,
+        512.7455352236124
+      ]
+    },
+    "3": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            448.372768431385,
+            1240.5,
+            485.27678628852783
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "page": 1,
+      "bbox": [
+        183.06821119550492,
+        504.7877250924974,
+        487.1940766418968,
+        546.0809104457765
+      ]
+    },
+    "4": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            448.372768431385,
+            1240.5,
+            485.27678628852783
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "page": 1,
+      "bbox": [
+        183.40041663631592,
+        540.6026785487294,
+        514.5400409167437,
+        574.1183035487296
+      ]
+    },
+    "5": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0,
+            448.372768431385,
+            1240.5,
+            485.27678628852783
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "page": 1,
+      "bbox": [
+        188.49488812772174,
+        578.9062492394147,
+        695.3932123593213,
+        617.3110462144141
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1231.4196426360709,
+            1240.5,
+            1263.1308135393451
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.042102277179,
+        1137.6889542446108,
+        743.7905544898641,
+        1170.8705352734808
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1231.4196426360709,
+            1240.5,
+            1263.1308135393451
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        188.49487531285786,
+        1170.8502917654182,
+        751.432215336501,
+        1201.460754873753
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1231.42,
+            1240.5,
+            1263.13
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        0,
+        1203.9508927252525,
+        1240.5,
+        1208.9508927252525
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            1200.95,
+            1240.5,
+            1264.78
+          ]
+        }
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1461.2005808044335,
+            1240.5,
+            1495.2601747544327
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.0420909584237,
+        1308.4151788183271,
+        1026.5328573672437,
+        1339.3191966754698
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1461.2005808044335,
+            1240.5,
+            1495.2601747544327
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.04209326566547,
+        1341.7587204413521,
+        639.3542196020143,
+        1369.8183143913514
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1461.2005808044335,
+            1240.5,
+            1495.2601747544327
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.04210538861827,
+        1372.3691855576312,
+        621.5236116399032,
+        1400.4287795076302
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1461.2005808044335,
+            1240.5,
+            1495.2601747544327
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.0421208717681,
+        1402.8683034520734,
+        751.4322256594943,
+        1433.772321309216
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0,
+            1461.2,
+            1240.5,
+            1495.26
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        0,
+        1433.5901173850764,
+        1240.5,
+        1438.5901173850764
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            1430.59,
+            1240.5,
+            1527.4
+          ]
+        }
+      ]
+    },
+    "26": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            275.04505754861964,
+            1240.5,
+            309.10465149861875
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 2,
+      "bbox": [
+        191.04210763468083,
+        1573.8880809064683,
+        685.2043088194054,
+        1601.9476748564675
+      ]
+    },
+    "27": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            275.04505754861964,
+            1240.5,
+            309.10465149861875
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        191.0421158551327,
+        153.05232654285268,
+        827.8490651895281,
+        183.68303509255668
+      ]
+    },
+    "28": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            275.04505754861964,
+            1240.5,
+            309.10465149861875
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        191.04209970519813,
+        183.66279131901555,
+        667.3737073712139,
+        214.2732544273508
+      ]
+    },
+    "29": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            275.04505754861964,
+            1240.5,
+            309.10465149861875
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        191.04209405297743,
+        216.76339271614253,
+        843.1324548028748,
+        245.05580343042826
+      ]
+    },
+    "30": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            275.05,
+            1240.5,
+            309.1
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        0,
+        247.2321430727814,
+        1240.5,
+        252.2321430727814
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            244.23,
+            1240.5,
+            338.69
+          ]
+        }
+      ]
+    },
+    "31": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            537.6026791229993,
+            1240.5,
+            571.8950898372854
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        196.1365731645259,
+        385.18168561502586,
+        759.0739131881691,
+        413.2412795650249
+      ]
+    },
+    "32": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            537.6026791229993,
+            1240.5,
+            571.8950898372854
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        196.1365573881671,
+        415.68080328802284,
+        713.2238225634344,
+        443.97321400230857
+      ]
+    },
+    "33": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            537.6026791229993,
+            1240.5,
+            571.8950898372854
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        196.13655147115858,
+        446.40261758914625,
+        787.0934259571783,
+        477.0535715802189
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            537.6026791229993,
+            1240.5,
+            571.8950898372854
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        196.13655839961825,
+        479.5639529994918,
+        787.093432885638,
+        507.62354694949096
+      ]
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            537.6,
+            1240.5,
+            571.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "page": 3,
+      "bbox": [
+        0,
+        510.13392889344857,
+        1240.5,
+        515.1339288934486
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            507.13,
+            1240.5,
+            596.86
+          ]
+        }
+      ]
+    },
+    "40": {
+      "page": 3,
+      "bbox": [
+        0,
+        1268.3343032852827,
+        1240.5,
+        1273.3343032852827
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1268.3343032852827,
+            1240.5,
+            1468.6406243552574
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 40 in the original shared passage."
+    },
+    "41": {
+      "page": 3,
+      "bbox": [
+        0,
+        1268.3343032852827,
+        1240.5,
+        1273.3343032852827
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1268.3343032852827,
+            1240.5,
+            1468.6406243552574
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 41 in the original shared passage."
+    },
+    "42": {
+      "page": 3,
+      "bbox": [
+        0,
+        1268.3343032852827,
+        1240.5,
+        1273.3343032852827
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1268.3343032852827,
+            1240.5,
+            1468.6406243552574
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 42 in the original shared passage."
+    },
+    "43": {
+      "page": 3,
+      "bbox": [
+        0,
+        1268.3343032852827,
+        1240.5,
+        1273.3343032852827
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1268.3343032852827,
+            1240.5,
+            1468.6406243552574
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 43 in the original shared passage."
+    },
+    "44": {
+      "page": 3,
+      "bbox": [
+        0,
+        1268.3343032852827,
+        1240.5,
+        1273.3343032852827
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1268.3343032852827,
+            1240.5,
+            1468.6406243552574
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 44 in the original shared passage."
+    },
+    "50": {
+      "page": 4,
+      "bbox": [
+        0,
+        184.03268812422255,
+        1240.5,
+        189.03268812422255
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            184.03268812422255,
+            1240.5,
+            407.6904072101861
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 50 in the original shared passage."
+    },
+    "51": {
+      "page": 4,
+      "bbox": [
+        0,
+        184.03268812422255,
+        1240.5,
+        189.03268812422255
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            184.03268812422255,
+            1240.5,
+            407.6904072101861
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 51 in the original shared passage."
+    },
+    "52": {
+      "page": 4,
+      "bbox": [
+        0,
+        184.03268812422255,
+        1240.5,
+        189.03268812422255
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            184.03268812422255,
+            1240.5,
+            407.6904072101861
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 52 in the original shared passage."
+    },
+    "53": {
+      "page": 4,
+      "bbox": [
+        0,
+        184.03268812422255,
+        1240.5,
+        189.03268812422255
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            184.03268812422255,
+            1240.5,
+            407.6904072101861
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 53 in the original shared passage."
+    },
+    "54": {
+      "page": 4,
+      "bbox": [
+        0,
+        184.03268812422255,
+        1240.5,
+        189.03268812422255
+      ],
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            184.03268812422255,
+            1240.5,
+            407.6904072101861
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "notes": "Answer printed blank 54 in the original shared passage."
+    },
+    "_sourceEnd": [
+      7,
+      1720
+    ],
+    "74": {
+      "page": 6,
+      "bbox": [
+        185.94763698714377,
+        1043.3066867339626,
+        435.57597281542303,
+        1069.0178568070291
+      ],
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            877.8593013528174,
+            1240.5,
+            1040.3066867339626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "page": 6,
+      "bbox": [
+        185.9476472903996,
+        1196.3590124278091,
+        552.7484586082451,
+        1227.0200899697736
+      ],
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            877.8593013528174,
+            1240.5,
+            1040.3066867339626
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "page": 6,
+      "bbox": [
+        185.4583385517776,
+        1510.34280897335,
+        540.3957315796354,
+        1550.479581622979
+      ],
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            1352.513081080778,
+            1240.5,
+            1507.34280897335
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "page": 7,
+      "bbox": [
+        185.94764476299525,
+        247.23214340803884,
+        476.3316115341713,
+        275.52455412232473
+      ],
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0,
+            1352.513081080778,
+            1240.5,
+            1507.34280897335
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "page": 7,
+      "bbox": [
+        185.9476444431532,
+        844.3386634120386,
+        629.1653003076681,
+        874.9491265203741
+      ],
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            403.5886624548695,
+            1240.5,
+            841.3386634120386
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "page": 7,
+      "bbox": [
+        185.94765765159138,
+        999.8102673130305,
+        654.6375596098562,
+        1030.7142851701733
+      ],
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            403.5886624548695,
+            1240.5,
+            841.3386634120386
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "page": 7,
+      "bbox": [
+        183.40041558042788,
+        1155.5450588524945,
+        713.2238038025703,
+        1181.0537786629125
+      ],
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0,
+            403.5886624548695,
+            1240.5,
+            841.3386634120386
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "45": {
+      "page": 3,
+      "bbox": [
+        185.94763738928714,
+        1471.6406243552574,
+        338.78131319944856,
+        1499.933035069543
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1469.6406243552574,
+            1240.5,
+            1720
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            32,
+            1240.5,
+            183.03268812422255
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionTexts": {
+        "A": "必然",
+        "B": "密切",
+        "C": "代替",
+        "D": "发展",
+        "E": "不断"
+      },
+      "notes": "The complete labeled word bank is transcribed from the supplied worked answers on source page 10. The question passage is unchanged."
+    },
+    "46": {
+      "page": 3,
+      "bbox": [
+        185.94763738928714,
+        1471.6406243552574,
+        338.78131319944856,
+        1499.933035069543
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1469.6406243552574,
+            1240.5,
+            1720
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            32,
+            1240.5,
+            183.03268812422255
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionTexts": {
+        "A": "必然",
+        "B": "密切",
+        "C": "代替",
+        "D": "发展",
+        "E": "不断"
+      },
+      "notes": "The complete labeled word bank is transcribed from the supplied worked answers on source page 10. The question passage is unchanged."
+    },
+    "47": {
+      "page": 3,
+      "bbox": [
+        185.94763738928714,
+        1471.6406243552574,
+        338.78131319944856,
+        1499.933035069543
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1469.6406243552574,
+            1240.5,
+            1720
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            32,
+            1240.5,
+            183.03268812422255
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionTexts": {
+        "A": "必然",
+        "B": "密切",
+        "C": "代替",
+        "D": "发展",
+        "E": "不断"
+      },
+      "notes": "The complete labeled word bank is transcribed from the supplied worked answers on source page 10. The question passage is unchanged."
+    },
+    "48": {
+      "page": 3,
+      "bbox": [
+        185.94763738928714,
+        1471.6406243552574,
+        338.78131319944856,
+        1499.933035069543
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1469.6406243552574,
+            1240.5,
+            1720
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            32,
+            1240.5,
+            183.03268812422255
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionTexts": {
+        "A": "必然",
+        "B": "密切",
+        "C": "代替",
+        "D": "发展",
+        "E": "不断"
+      },
+      "notes": "The complete labeled word bank is transcribed from the supplied worked answers on source page 10. The question passage is unchanged."
+    },
+    "49": {
+      "page": 3,
+      "bbox": [
+        185.94763738928714,
+        1471.6406243552574,
+        338.78131319944856,
+        1499.933035069543
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0,
+            1469.6406243552574,
+            1240.5,
+            1720
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            0,
+            32,
+            1240.5,
+            183.03268812422255
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionTexts": {
+        "A": "必然",
+        "B": "密切",
+        "C": "代替",
+        "D": "发展",
+        "E": "不断"
+      },
+      "notes": "The complete labeled word bank is transcribed from the supplied worked answers on source page 10. The question passage is unchanged."
+    },
+    "1": {
+      "page": 1,
+      "bbox": [
+        0,
+        255.06696479204686,
+        1240.5,
+        260.06696479204686
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            252.07,
+            1240.5,
+            287.76
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              288.76,
+              1240.5,
+              319.23
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              319.23,
+              1240.5,
+              347.47
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              347.47,
+              1240.5,
+              377.99
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              377.99,
+              1240.5,
+              410.07
+            ]
+          }
+        ]
+      }
+    },
+    "17": {
+      "page": 2,
+      "bbox": [
+        0,
+        864.7456406773975,
+        1240.5,
+        869.7456406773975
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            861.75,
+            1240.5,
+            897.46
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 2,
+            "bbox": [
+              0.0,
+              898.46,
+              1240.5,
+              926.43
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 2,
+            "bbox": [
+              0.0,
+              926.43,
+              1240.5,
+              957.13
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 2,
+            "bbox": [
+              0.0,
+              957.13,
+              1240.5,
+              990.29
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 2,
+            "bbox": [
+              0.0,
+              990.29,
+              1240.5,
+              1049.26
+            ]
+          }
+        ]
+      }
+    },
+    "73": {
+      "page": 6,
+      "bbox": [
+        0,
+        650.2901789304638,
+        1240.5,
+        655.2901789304638
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            647.29,
+            1240.5,
+            678.08
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              679.08,
+              1240.5,
+              712.24
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              712.24,
+              1240.5,
+              742.74
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              742.74,
+              1240.5,
+              773.47
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              773.47,
+              1240.5,
+              832.85
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-04-chinese-stem-paper-1": {
+    "25": {
+      "page": 2,
+      "bbox": [
+        0,
+        278.05955958000004,
+        595.2756,
+        283.05955958000004
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            275.06,
+            595.28,
+            290.62
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "33": {
+      "page": 2,
+      "bbox": [
+        0,
+        652.57053008,
+        595.2756,
+        657.57053008
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            649.57,
+            595.28,
+            665.23
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 2,
+            "bbox": [
+              87.04,
+              666.23,
+              134.06,
+              680.78
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 2,
+            "bbox": [
+              134.06,
+              666.23,
+              180.43,
+              680.78
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 2,
+            "bbox": [
+              180.43,
+              666.23,
+              226.86,
+              680.78
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 2,
+            "bbox": [
+              226.86,
+              666.23,
+              595.28,
+              680.78
+            ]
+          }
+        ]
+      }
+    },
+    "48": {
+      "page": 3,
+      "bbox": [
+        0,
+        418.51993158000005,
+        595.2756,
+        423.51993158000005
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            415.52,
+            595.28,
+            431.08
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "70": {
+      "page": 5,
+      "bbox": [
+        0,
+        168.8126035800002,
+        595.2756,
+        173.8126035800002
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            165.81,
+            595.28,
+            181.42
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 5,
+            "bbox": [
+              87.04,
+              182.42,
+              155.07,
+              196.98
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 5,
+            "bbox": [
+              155.07,
+              182.42,
+              222.45,
+              196.98
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 5,
+            "bbox": [
+              222.45,
+              182.42,
+              289.89,
+              196.98
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 5,
+            "bbox": [
+              289.89,
+              182.42,
+              595.28,
+              226.37
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-04-chinese-humanities-paper-1": {
+    "10": {
+      "page": 1,
+      "bbox": [
+        0,
+        558.9302820800001,
+        595.2756,
+        563.9302820800001
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            555.93,
+            595.28,
+            571.59
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 1,
+            "bbox": [
+              87.04,
+              572.59,
+              144.57,
+              602.8
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 1,
+            "bbox": [
+              144.57,
+              572.59,
+              190.94,
+              602.8
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 1,
+            "bbox": [
+              190.94,
+              572.59,
+              247.87,
+              602.8
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 1,
+            "bbox": [
+              247.87,
+              572.59,
+              595.28,
+              602.8
+            ]
+          }
+        ]
+      }
+    },
+    "25": {
+      "page": 2,
+      "bbox": [
+        0,
+        324.8796835800001,
+        595.2756,
+        329.8796835800001
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            321.88,
+            595.28,
+            353.09
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "33": {
+      "page": 2,
+      "bbox": [
+        0,
+        714.997262037,
+        595.2756,
+        719.997262037
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            712.0,
+            595.28,
+            806.89
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "48": {
+      "page": 3,
+      "bbox": [
+        0,
+        496.55347158,
+        595.2756,
+        501.55347158
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            493.55,
+            595.28,
+            524.77
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "70": {
+      "page": 5,
+      "bbox": [
+        0,
+        231.23943558000008,
+        595.2756,
+        236.23943558000008
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            228.24,
+            595.28,
+            243.85
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 5,
+            "bbox": [
+              87.04,
+              244.85,
+              155.07,
+              275.06
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 5,
+            "bbox": [
+              155.07,
+              244.85,
+              222.45,
+              275.06
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 5,
+            "bbox": [
+              222.45,
+              244.85,
+              289.89,
+              275.06
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 5,
+            "bbox": [
+              289.89,
+              244.85,
+              595.28,
+              275.06
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-03-chinese-stem-paper-1": {
+    "10": {
+      "page": 1,
+      "bbox": [
+        0,
+        574.076,
+        595,
+        579.076
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            571.08,
+            595,
+            586.68
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              587.68,
+              595,
+              603.28
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              603.28,
+              595,
+              618.88
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              618.88,
+              595,
+              634.48
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              634.48,
+              595,
+              664.68
+            ]
+          }
+        ]
+      }
+    },
+    "25": {
+      "page": 2,
+      "bbox": [
+        0,
+        308.876,
+        595,
+        313.876
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            305.88,
+            595,
+            321.48
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "33": {
+      "page": 2,
+      "bbox": [
+        0,
+        698.876,
+        595,
+        703.876
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            695.88,
+            595,
+            806.0
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "48": {
+      "page": 3,
+      "bbox": [
+        0,
+        418.076,
+        595,
+        423.076
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            415.08,
+            595,
+            446.28
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "70": {
+      "page": 5,
+      "bbox": [
+        0,
+        262.076,
+        595,
+        267.076
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            259.08,
+            595,
+            274.68
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 5,
+            "bbox": [
+              87.0,
+              275.68,
+              154.05,
+              350.68
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 5,
+            "bbox": [
+              154.05,
+              275.68,
+              220.55,
+              350.68
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 5,
+            "bbox": [
+              220.55,
+              275.68,
+              287.05,
+              305.88
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 5,
+            "bbox": [
+              287.05,
+              275.68,
+              595,
+              305.88
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-03-chinese-humanities-paper-1": {
+    "10": {
+      "page": 1,
+      "bbox": [
+        0,
+        682.9820000000001,
+        595.3,
+        687.9820000000001
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            679.98,
+            595.3,
+            806.9
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "25": {
+      "page": 2,
+      "bbox": [
+        0,
+        589.383,
+        595.3,
+        594.383
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            586.38,
+            595.3,
+            648.78
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "33": {
+      "page": 3,
+      "bbox": [
+        0,
+        433.383,
+        595.3,
+        438.383
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            0.0,
+            430.38,
+            595.3,
+            445.98
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 3,
+            "bbox": [
+              0.0,
+              446.98,
+              300.0,
+              462.58
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 3,
+            "bbox": [
+              300.0,
+              446.98,
+              595.3,
+              462.58
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 3,
+            "bbox": [
+              0.0,
+              462.58,
+              300.0,
+              492.78
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 3,
+            "bbox": [
+              300.0,
+              462.58,
+              595.3,
+              521.98
+            ]
+          }
+        ]
+      }
+    },
+    "48": {
+      "page": 4,
+      "bbox": [
+        0,
+        277.38300000000004,
+        595.3,
+        282.38300000000004
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            274.38,
+            595.3,
+            305.58
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "70": {
+      "page": 6,
+      "bbox": [
+        0,
+        355.383,
+        595.3,
+        360.383
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            0.0,
+            352.38,
+            595.3,
+            383.58
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              384.58,
+              300.0,
+              400.18
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 6,
+            "bbox": [
+              300.0,
+              384.58,
+              595.3,
+              400.18
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 6,
+            "bbox": [
+              0.0,
+              400.18,
+              300.0,
+              430.38
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 6,
+            "bbox": [
+              300.0,
+              400.18,
+              595.3,
+              430.38
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-01-chinese-stem-paper-1": {
+    "10": {
+      "page": 1,
+      "bbox": [
+        0,
+        402.18199999999996,
+        595.3,
+        407.18199999999996
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            0.0,
+            399.18,
+            595.3,
+            416.58
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              417.58,
+              595.3,
+              433.18
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              433.18,
+              595.3,
+              448.78
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              448.78,
+              595.3,
+              464.38
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 1,
+            "bbox": [
+              0.0,
+              464.38,
+              595.3,
+              498.81
+            ]
+          }
+        ]
+      }
+    },
+    "25": {
+      "page": 2,
+      "bbox": [
+        0,
+        292.98300000000006,
+        595.3,
+        297.98300000000006
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            289.98,
+            595.3,
+            327.21
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "32": {
+      "page": 2,
+      "bbox": [
+        0,
+        651.782,
+        595.3,
+        656.782
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            648.78,
+            595.3,
+            806.9
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "page": 5,
+      "bbox": [
+        0,
+        183.78300000000002,
+        595.3,
+        188.78300000000002
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            0.0,
+            180.78,
+            595.3,
+            196.38
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 5,
+            "bbox": [
+              87.0,
+              197.38,
+              146.64,
+              249.21
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 5,
+            "bbox": [
+              146.64,
+              197.38,
+              206.04,
+              249.21
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 5,
+            "bbox": [
+              206.04,
+              197.38,
+              265.2,
+              249.21
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 5,
+            "bbox": [
+              265.2,
+              197.38,
+              595.3,
+              249.21
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-01-chinese-humanities-paper-1": {
+    "20": {
+      "page": 2,
+      "bbox": [
+        0,
+        121.38895999999988,
+        595.32,
+        126.38895999999988
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            0.0,
+            118.39,
+            595.32,
+            149.59
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "50": {
+      "page": 4,
+      "bbox": [
+        0,
+        214.9889599999999,
+        595.32,
+        219.9889599999999
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            0.0,
+            211.99,
+            595.32,
+            274.42
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2025-12-chinese-humanities-paper-1": {
+    "40": {
+      "page": 7,
+      "bbox": [
+        0,
+        262.076,
+        595,
+        267.076
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            0.0,
+            259.08,
+            595,
+            274.68
+          ]
+        }
+      ],
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 7,
+            "bbox": [
+              0.0,
+              275.68,
+              595,
+              291.28
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 7,
+            "bbox": [
+              0.0,
+              291.28,
+              595,
+              306.88
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 7,
+            "bbox": [
+              0.0,
+              306.88,
+              595,
+              322.48
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 7,
+            "bbox": [
+              0.0,
+              322.48,
+              595,
+              353.99
+            ]
+          }
+        ]
+      }
+    },
+    "60": {
+      "page": 8,
+      "bbox": [
+        0,
+        667.676,
+        595,
+        672.676
+      ],
+      "assetRevision": "heading-cleanup-v1",
+      "stemBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            0.0,
+            664.68,
+            595,
+            697.19
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            0.0,
+            32.0,
+            595,
+            71.19
+          ]
+        }
+      ],
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            525.28,
+            507.93,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  }
+}

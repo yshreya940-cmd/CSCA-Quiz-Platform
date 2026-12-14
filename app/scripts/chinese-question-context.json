@@ -1,0 +1,8721 @@
+{
+  "2026-04-chinese-stem-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            572.54,
+            331.8,
+            618.93
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            572.54,
+            331.8,
+            618.93
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            572.54,
+            331.8,
+            618.93
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            572.54,
+            331.8,
+            618.93
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            572.54,
+            331.8,
+            618.93
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            713.0,
+            331.8,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            713.0,
+            331.8,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            713.0,
+            331.8,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            713.0,
+            331.8,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            713.0,
+            331.8,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            166.76,
+            331.8,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            713.0,
+            298.09,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            713.0,
+            298.09,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "36": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            713.0,
+            298.09,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "37": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            713.0,
+            298.09,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "38": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            713.0,
+            298.09,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "39": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            166.76,
+            298.09,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "40": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            166.76,
+            298.09,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            166.76,
+            298.09,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            166.76,
+            298.09,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            166.76,
+            298.09,
+            213.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            307.22,
+            298.09,
+            353.62
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            229.37,
+            509.38,
+            306.8
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            229.37,
+            509.38,
+            306.8
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            416.65,
+            513.69,
+            478.47
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            416.65,
+            513.69,
+            478.47
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            416.65,
+            513.69,
+            478.47
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            635.14,
+            508.09,
+            696.96
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            635.14,
+            508.09,
+            696.96
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            635.14,
+            508.09,
+            696.96
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            635.14,
+            508.09,
+            696.96
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            635.14,
+            508.09,
+            696.96
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-04-chinese-humanities-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            635.01,
+            314.39,
+            681.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            635.01,
+            314.39,
+            681.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            635.01,
+            314.39,
+            681.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            635.01,
+            314.39,
+            681.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.04,
+            635.01,
+            314.39,
+            681.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            73.17,
+            314.39,
+            119.52
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            73.17,
+            314.39,
+            119.52
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            73.17,
+            314.39,
+            119.52
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            73.17,
+            314.39,
+            119.52
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            73.17,
+            314.39,
+            119.52
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.04,
+            213.63,
+            314.39,
+            259.98
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            104.39,
+            314.39,
+            150.73
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            104.39,
+            314.39,
+            150.73
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "36": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            104.39,
+            314.39,
+            150.73
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "37": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            104.39,
+            314.39,
+            150.73
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "38": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            104.39,
+            314.39,
+            150.73
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "39": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            244.85,
+            314.39,
+            291.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "40": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            244.85,
+            314.39,
+            291.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            244.85,
+            314.39,
+            291.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            244.85,
+            314.39,
+            291.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            244.85,
+            314.39,
+            291.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.04,
+            385.31,
+            314.39,
+            431.65
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            307.4,
+            508.67,
+            369.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            307.4,
+            508.67,
+            369.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            479.07,
+            508.11,
+            540.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            479.07,
+            508.11,
+            540.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            479.07,
+            508.11,
+            540.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            697.57,
+            509.58,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            697.57,
+            509.58,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            697.57,
+            509.58,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            697.57,
+            509.58,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.04,
+            697.57,
+            509.58,
+            759.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-03-chinese-stem-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            712.48,
+            413.0,
+            728.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            712.48,
+            413.0,
+            728.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            712.48,
+            413.0,
+            728.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            712.48,
+            413.0,
+            728.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            89.0,
+            89.48,
+            391.1,
+            103.79
+          ]
+        }
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            712.48,
+            413.0,
+            728.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "stemBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            392.6,
+            89.48,
+            506.65,
+            103.79
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            105.39,
+            301.95,
+            120.39
+          ]
+        }
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            135.28,
+            413.4,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            135.28,
+            413.4,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            135.28,
+            413.4,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            135.28,
+            413.4,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            135.28,
+            413.4,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            228.88,
+            413.4,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.0,
+            120.68,
+            369.36,
+            134.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            372.25,
+            120.68,
+            507.25,
+            134.99
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            136.59,
+            228.45,
+            151.59
+          ]
+        }
+      ]
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.0,
+            120.68,
+            369.36,
+            134.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "36": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.0,
+            120.68,
+            369.36,
+            134.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "37": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.0,
+            120.68,
+            369.36,
+            134.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "38": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.0,
+            120.68,
+            369.36,
+            134.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "39": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            228.88,
+            369.05,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "40": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            228.88,
+            369.05,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            228.88,
+            369.05,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            228.88,
+            369.05,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            228.88,
+            369.05,
+            245.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            338.08,
+            363.8,
+            354.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            353.68,
+            510.15,
+            432.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            353.68,
+            510.15,
+            432.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            587.68,
+            507.95,
+            713.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            587.68,
+            507.95,
+            713.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            587.68,
+            507.95,
+            713.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            213.28,
+            513.55,
+            276.39
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            89.0,
+            277.99,
+            228.1,
+            290.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            227.9,
+            276.68,
+            451.5,
+            290.99
+          ]
+        }
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 6,
+            "bbox": [
+              89.0,
+              293.59,
+              133.93,
+              306.59
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 6,
+            "bbox": [
+              156.3,
+              293.59,
+              201.23,
+              306.59
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 6,
+            "bbox": [
+              223.65,
+              293.59,
+              268.58,
+              306.59
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 6,
+            "bbox": [
+              291.6,
+              293.59,
+              347.17,
+              306.59
+            ]
+          }
+        ]
+      }
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            213.28,
+            513.55,
+            276.39
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            89.0,
+            277.99,
+            228.1,
+            290.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "stemBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            350.2,
+            292.28,
+            507.2,
+            306.59
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            89.0,
+            309.19,
+            174.3,
+            322.19
+          ]
+        }
+      ],
+      "optionBoxes": {
+        "A": [
+          {
+            "page": 6,
+            "bbox": [
+              234.95,
+              309.19,
+              311.05,
+              322.19
+            ]
+          }
+        ],
+        "B": [
+          {
+            "page": 6,
+            "bbox": [
+              333.1,
+              309.19,
+              409.2,
+              322.19
+            ]
+          }
+        ],
+        "C": [
+          {
+            "page": 6,
+            "bbox": [
+              431.25,
+              309.19,
+              507.35,
+              322.19
+            ]
+          }
+        ],
+        "D": [
+          {
+            "page": 6,
+            "bbox": [
+              108.8,
+              324.79,
+              184.8,
+              337.79
+            ]
+          }
+        ]
+      }
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            338.08,
+            510.15,
+            510.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            338.08,
+            510.15,
+            510.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            338.08,
+            510.15,
+            510.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-03-chinese-humanities-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            134.98,
+            479.13,
+            166.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            134.98,
+            479.13,
+            166.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            134.98,
+            479.13,
+            166.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            134.98,
+            479.13,
+            166.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            134.98,
+            479.13,
+            166.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            290.98,
+            479.13,
+            322.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            290.98,
+            479.13,
+            322.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            290.98,
+            479.13,
+            322.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            290.98,
+            479.13,
+            322.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            290.98,
+            479.13,
+            322.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            446.98,
+            479.13,
+            478.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            524.98,
+            465.21,
+            556.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            524.98,
+            465.21,
+            556.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "37": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            524.98,
+            465.21,
+            556.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "39": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            696.58,
+            465.21,
+            728.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "40": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            696.58,
+            465.21,
+            728.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            696.58,
+            465.21,
+            728.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            696.58,
+            465.21,
+            728.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            696.58,
+            465.21,
+            728.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.0,
+            166.18,
+            470.49,
+            198.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            462.58,
+            507.31,
+            523.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            462.58,
+            507.31,
+            523.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            634.18,
+            507.21,
+            757.83
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            72.58,
+            427.88,
+            87.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            634.18,
+            507.21,
+            757.83
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            72.58,
+            427.88,
+            87.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            634.18,
+            507.21,
+            757.83
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            72.58,
+            427.88,
+            87.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            275.38,
+            507.21,
+            321.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            275.38,
+            507.21,
+            321.03
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            446.98,
+            507.21,
+            617.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            446.98,
+            507.21,
+            617.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            446.98,
+            507.21,
+            617.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-01-chinese-stem-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            542.65,
+            384.2,
+            589.11
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            542.65,
+            384.2,
+            589.11
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            542.65,
+            384.2,
+            589.11
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            542.65,
+            384.2,
+            589.11
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.0,
+            542.65,
+            384.2,
+            589.11
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            71.85,
+            415.28,
+            90.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            71.85,
+            415.28,
+            90.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            71.85,
+            415.28,
+            90.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            71.85,
+            415.28,
+            90.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            71.85,
+            415.28,
+            90.36
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "21": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "22": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "23": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "24": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "25": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.0,
+            196.65,
+            418.28,
+            215.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            118.65,
+            400.41,
+            137.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            150.58,
+            507.21,
+            198.03
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            118.65,
+            400.41,
+            137.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            150.58,
+            507.21,
+            198.03
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "36": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            118.65,
+            400.41,
+            137.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            150.58,
+            507.21,
+            198.03
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "37": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            118.65,
+            400.41,
+            137.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            150.58,
+            507.21,
+            198.03
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "38": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            118.65,
+            400.41,
+            137.16
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            150.58,
+            507.21,
+            198.03
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "39": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            212.25,
+            431.84,
+            230.76
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            244.18,
+            507.33,
+            291.63
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "40": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            212.25,
+            431.84,
+            230.76
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            244.18,
+            507.33,
+            291.63
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            212.25,
+            431.84,
+            230.76
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            244.18,
+            507.33,
+            291.63
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            212.25,
+            431.84,
+            230.76
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            244.18,
+            507.33,
+            291.63
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            212.25,
+            431.84,
+            230.76
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            244.18,
+            507.33,
+            291.63
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            306.58,
+            389.37,
+            323.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            337.78,
+            507.21,
+            385.23
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            306.58,
+            389.37,
+            323.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            337.78,
+            507.21,
+            385.23
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            306.58,
+            389.37,
+            323.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            337.78,
+            507.21,
+            385.23
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            306.58,
+            389.37,
+            323.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            337.78,
+            507.21,
+            385.23
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            306.58,
+            389.37,
+            323.22
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            88.0,
+            337.78,
+            507.21,
+            385.23
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            292.52,
+            507.21,
+            383.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            292.52,
+            507.21,
+            383.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            463.67,
+            511.89,
+            695.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            463.67,
+            511.89,
+            695.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.0,
+            463.67,
+            511.89,
+            695.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            137.05,
+            512.49,
+            213.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            137.05,
+            512.49,
+            213.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            339.32,
+            512.49,
+            586.23
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            339.32,
+            512.49,
+            586.23
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.0,
+            339.32,
+            512.49,
+            586.23
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2026-01-chinese-humanities-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "12": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "13": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "14": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "15": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "16": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "17": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "18": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "19": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "20": {
+      "contextBoxes": [
+        {
+          "page": 1,
+          "bbox": [
+            88.02,
+            603.07,
+            507.42,
+            665.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ]
+    },
+    "21": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "22": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "23": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "24": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "25": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.02,
+            649.87,
+            507.65,
+            759.2
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.02,
+            72.59,
+            348.39,
+            103.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            89.02,
+            105.7,
+            145.81,
+            118.26
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "32": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.02,
+            649.87,
+            507.65,
+            759.2
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.02,
+            72.59,
+            348.39,
+            103.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            146.58,
+            105.7,
+            203.26,
+            118.26
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "33": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.02,
+            649.87,
+            507.65,
+            759.2
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.02,
+            72.59,
+            348.39,
+            103.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            204.14,
+            105.7,
+            260.82,
+            118.26
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "34": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.02,
+            649.87,
+            507.65,
+            759.2
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.02,
+            72.59,
+            348.39,
+            103.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            261.7,
+            105.7,
+            318.38,
+            118.26
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "35": {
+      "contextBoxes": [
+        {
+          "page": 2,
+          "bbox": [
+            88.02,
+            649.87,
+            507.65,
+            759.2
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            88.02,
+            72.59,
+            348.39,
+            103.9
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "stemBoxes": [
+        {
+          "page": 3,
+          "bbox": [
+            319.15,
+            105.7,
+            370.78,
+            118.26
+          ]
+        }
+      ],
+      "embeddedCloze": true
+    },
+    "36": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "37": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "38": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "39": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "40": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "41": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "42": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "43": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "44": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "45": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "46": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "47": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "48": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "49": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "50": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "51": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            306.62,
+            507.66,
+            383.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "52": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            306.62,
+            507.66,
+            383.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "53": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            306.62,
+            507.66,
+            383.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "54": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            306.62,
+            507.66,
+            383.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "55": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            306.62,
+            507.66,
+            383.58
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "56": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            603.07,
+            512.92,
+            726.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "57": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            603.07,
+            512.92,
+            726.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "58": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            603.07,
+            512.92,
+            726.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "59": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            603.07,
+            512.92,
+            726.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "60": {
+      "contextBoxes": [
+        {
+          "page": 4,
+          "bbox": [
+            88.02,
+            603.07,
+            512.92,
+            726.83
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "61": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            228.59,
+            507.66,
+            336.78
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            228.59,
+            507.66,
+            336.78
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            228.59,
+            507.66,
+            336.78
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            228.59,
+            507.66,
+            336.78
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            228.59,
+            507.66,
+            336.78
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            525.04,
+            512.8,
+            695.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            525.04,
+            512.8,
+            695.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            525.04,
+            512.8,
+            695.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            525.04,
+            512.8,
+            695.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [
+        {
+          "page": 5,
+          "bbox": [
+            88.02,
+            525.04,
+            512.8,
+            695.63
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            197.39,
+            512.94,
+            321.18
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            197.39,
+            512.94,
+            321.18
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            197.39,
+            512.94,
+            321.18
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            197.39,
+            512.94,
+            321.18
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            197.39,
+            512.94,
+            321.18
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            493.84,
+            507.64,
+            664.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            493.84,
+            507.64,
+            664.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            493.84,
+            507.64,
+            664.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            493.84,
+            507.64,
+            664.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 6,
+          "bbox": [
+            88.02,
+            493.84,
+            507.64,
+            664.43
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "2025-12-chinese-humanities-paper-1": {
+    "1": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "2": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "3": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "4": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "5": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "6": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "7": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "8": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "9": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "12": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "13": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "14": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "15": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "16": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "17": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "18": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "19": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "20": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "21": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "22": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "23": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "24": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "25": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "26": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "27": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "28": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "29": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "30": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "31": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "32": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "33": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "34": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "35": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "36": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "37": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "38": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "39": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "40": {
+      "contextBoxes": [],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "41": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "42": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "43": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "44": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "45": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "46": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "47": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "48": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "49": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "50": {
+      "contextBoxes": [
+        {
+          "page": 7,
+          "bbox": [
+            88.0,
+            384.88,
+            508.03,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "51": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "52": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "53": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "54": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "55": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "56": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "57": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            166.48,
+            507.95,
+            291.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "58": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            525.28,
+            507.93,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "59": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            525.28,
+            507.93,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "60": {
+      "contextBoxes": [
+        {
+          "page": 8,
+          "bbox": [
+            88.0,
+            525.28,
+            507.93,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "embeddedCloze": true,
+      "stemBoxes": []
+    },
+    "61": {
+      "contextBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            88.0,
+            74.19,
+            510.85,
+            167.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "62": {
+      "contextBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            88.0,
+            74.19,
+            510.85,
+            167.19
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "63": {
+      "contextBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            88.0,
+            369.28,
+            508.2,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "64": {
+      "contextBoxes": [
+        {
+          "page": 9,
+          "bbox": [
+            88.0,
+            369.28,
+            508.2,
+            525.99
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "65": {
+      "contextBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            88.0,
+            74.19,
+            510.3,
+            198.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "66": {
+      "contextBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            88.0,
+            74.19,
+            510.3,
+            198.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "67": {
+      "contextBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            88.0,
+            400.48,
+            513.45,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "68": {
+      "contextBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            88.0,
+            400.48,
+            513.45,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "69": {
+      "contextBoxes": [
+        {
+          "page": 10,
+          "bbox": [
+            88.0,
+            400.48,
+            513.45,
+            588.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "70": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            197.68,
+            510.15,
+            416.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "71": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            197.68,
+            510.15,
+            416.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "72": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            197.68,
+            510.15,
+            416.79
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "73": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            712.48,
+            508.2,
+            759.99
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            74.19,
+            511.3,
+            198.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "74": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            712.48,
+            508.2,
+            759.99
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            74.19,
+            511.3,
+            198.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "75": {
+      "contextBoxes": [
+        {
+          "page": 11,
+          "bbox": [
+            88.0,
+            712.48,
+            508.2,
+            759.99
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            74.19,
+            511.3,
+            198.39
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "76": {
+      "contextBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            494.08,
+            513.35,
+            759.99
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            88.0,
+            74.19,
+            513.35,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "77": {
+      "contextBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            494.08,
+            513.35,
+            759.99
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            88.0,
+            74.19,
+            513.35,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "78": {
+      "contextBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            494.08,
+            513.35,
+            759.99
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            88.0,
+            74.19,
+            513.35,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "79": {
+      "contextBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            494.08,
+            513.35,
+            759.99
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            88.0,
+            74.19,
+            513.35,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "80": {
+      "contextBoxes": [
+        {
+          "page": 12,
+          "bbox": [
+            88.0,
+            494.08,
+            513.35,
+            759.99
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            88.0,
+            74.19,
+            513.35,
+            151.59
+          ]
+        }
+      ],
+      "optionLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  }
+}
