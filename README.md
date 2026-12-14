@@ -1,6 +1,6 @@
-# CSCA Quiz Platform — source handoff
+# CSCA Quiz Platform - source handoff
 
-Source snapshot prepared December 14, 2026 for the CSCA Exam Practice platform at **https://csca.applyforchina.com**.
+**https://csca.applyforchina.com**.
 
 ## Where everything is
 
